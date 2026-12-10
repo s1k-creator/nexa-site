@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Criar conta — Nexa</title>
+  <meta name="description" content="Crie sua conta Nexa e teste agentes de IA por 7 dias, sem cartão de crédito.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23C9F66B'/%3E%3Cpath d='M16 8v16M8 16h16M10.3 10.3l11.4 11.4M21.7 10.3 10.3 21.7' stroke='%230E1B15' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css">
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body class="auth-page">
+  <aside class="auth-brand">
+    <a class="logo" href="index.html" aria-label="Nexa — página inicial">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      </span>
+      <span class="logo-word">nexa<span class="logo-dot">.</span></span>
+    </a>
+
+    <div class="auth-brand-copy">
+      <span class="eyebrow">7 dias grátis · sem cartão</span>
+      <h1>Sua operação pode começar a <span class="hl">delegar</span> hoje.</h1>
+      <p>Crie o workspace, conecte uma ferramenta e coloque o primeiro agente para trabalhar. Sem projeto de meses e sem time técnico.</p>
+      <div class="auth-points">
+        <div class="auth-point"><span class="ap-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>3 setores prontos para usar</div>
+        <div class="auth-point"><span class="ap-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>+40 integrações nativas</div>
+        <div class="auth-point"><span class="ap-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Cancele quando quiser</div>
+      </div>
+    </div>
+
+    <div class="auth-brand-foot">
+      <span class="abf-avatar" aria-hidden="true">AC</span>
+      <p><strong>“O SLA saiu de 82% para 98%.”</strong>André Costa · Head de CX, Northpay</p>
+    </div>
+  </aside>
+
+  <main class="auth-main">
+    <div class="auth-card">
+      <a class="auth-back" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Voltar ao site
+      </a>
+
+      <h2>Criar sua conta</h2>
+      <p class="auth-sub">Já tem uma conta? <a href="login.html">Entrar</a></p>
+
+      <form class="auth-form" data-auth-form>
+        <div class="field-row">
+          <div class="field">
+            <label for="signupName">Seu nome</label>
+            <input id="signupName" name="name" type="text" placeholder="Nome e sobrenome" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="signupCompany">Empresa</label>
+            <input id="signupCompany" name="company" type="text" placeholder="Nome da empresa" autocomplete="organization" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="signupEmail">E-mail de trabalho</label>
+          <input id="signupEmail" name="email" type="email" placeholder="voce@empresa.com" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="signupPassword">Senha</label>
+          <div class="pass-wrap">
+            <input id="signupPassword" name="password" type="password" placeholder="Mínimo de 8 caracteres" autocomplete="new-password" minlength="8" required>
+            <button type="button" class="pass-toggle" data-toggle-pass data-target="signupPassword" aria-label="Mostrar senha" aria-pressed="false">
+              <svg class="eye-on" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/></svg>
+              <svg class="eye-off" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m3 3 18 18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M10.6 6.1A9.9 9.9 0 0 1 12 6c6 0 9.5 6 9.5 6a17 17 0 0 1-3.1 3.6M6.2 7.4A17 17 0 0 0 2.5 12S6 18 12 18c1.3 0 2.5-.3 3.6-.7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="plan-pick-label">Comece com o plano <b id="authPlanName">Pro</b><span style="font-weight:500;color:var(--ink-mute)">7 dias grátis</span></div>
+        <div class="plan-pick" role="group" aria-label="Escolha o plano">
+          <button type="button" data-plan="basico">Básico<span>R$ 49/mês</span></button>
+          <button type="button" data-plan="pro" class="is-active">Pro<span>R$ 149/mês</span></button>
+          <button type="button" data-plan="ultra">Ultra<span>R$ 399/mês</span></button>
+        </div>
+
+        <label class="terms-row">
+          <input type="checkbox" name="terms" required>
+          <span>Concordo com os <a href="legal.html#termos">Termos de uso</a> e a <a href="legal.html#privacidade">Política de privacidade</a>.</span>
+        </label>
+
+        <button class="btn btn-dark" type="submit">Criar conta grátis
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </form>
+
+      <div class="auth-divider">ou</div>
+
+      <button class="social-btn" type="button" data-demo-login>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 12.2c0-.7-.1-1.3-.2-1.9H12v3.7h5.4a4.6 4.6 0 0 1-2 3v2.5h3.2c1.9-1.7 3-4.3 3-7.3Z" fill="#4285F4"/><path d="M12 22c2.7 0 5-.9 6.6-2.4l-3.2-2.5c-.9.6-2 1-3.4 1-2.6 0-4.8-1.8-5.6-4.1H3.1v2.6A10 10 0 0 0 12 22Z" fill="#34A853"/><path d="M6.4 14c-.2-.6-.3-1.3-.3-2s.1-1.4.3-2V7.4H3.1a10 10 0 0 0 0 9.2L6.4 14Z" fill="#FBBC05"/><path d="M12 5.9c1.5 0 2.8.5 3.8 1.5l2.8-2.8A10 10 0 0 0 3.1 7.4L6.4 10c.8-2.3 3-4.1 5.6-4.1Z" fill="#EA4335"/></svg>
+        Continuar com Google
+      </button>
+
+      <p class="auth-switch">Prefere ver primeiro? <a href="app.html">Abrir a demonstração</a></p>
+
+      <div class="auth-note">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M12 11v5M12 8h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span><strong>Ambiente de demonstração.</strong> Nenhum dado é enviado ou cobrado. Ao continuar, você entra no painel com dados fictícios.</span>
+      </div>
+      <div class="auth-trust">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Conexão segura · LGPD by design
+      </div>
+    </div>
+  </main>
+
+  <script src="site.js"></script>
+</body>
+</html>
