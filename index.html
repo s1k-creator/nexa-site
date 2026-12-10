@@ -1,0 +1,603 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nexa — Uma equipe de IA que trabalha pela sua empresa</title>
+  <meta name="description" content="A Nexa automatiza o operacional, atende clientes 24/7 e transforma dados em decisões. Conheça os planos Básico, Pro e Ultra.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23C9F66B'/%3E%3Cpath d='M16 8v16M8 16h16M10.3 10.3l11.4 11.4M21.7 10.3 10.3 21.7' stroke='%230E1B15' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="landing">
+
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html" aria-label="Nexa — página inicial">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </span>
+        <span class="logo-word">nexa<span class="logo-dot">.</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#beneficios">Benefícios</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#planos">Planos</a>
+        <a href="app.html">Plataforma</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="login" href="login.html">Entrar</a>
+        <a class="btn btn-lime" href="cadastro.html">Começar grátis
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#beneficios">Benefícios</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#planos">Planos</a>
+      <a href="app.html">Plataforma</a>
+      <a href="login.html">Entrar</a>
+      <a class="btn btn-lime" href="cadastro.html">Começar grátis</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-dots" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="badge hero-anim" style="--d:.05s"><span class="dot"></span> <b>Novo</b> · Agentes com memória do seu negócio</div>
+          <h1 class="hero-anim" style="--d:.12s">Sua empresa com uma equipe de IA que <span class="hl">não para</span>.</h1>
+          <p class="hero-sub hero-anim" style="--d:.2s">A Nexa assume o operacional: atende clientes, organiza dados e executa tarefas de verdade — 24 horas por dia, 7 dias por semana. Seu time fica com o que só humanos fazem.</p>
+          <div class="hero-actions hero-anim" style="--d:.28s">
+            <a class="btn btn-dark" href="cadastro.html">Começar grátis
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-outline" href="app.html">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3" stroke="currentColor" stroke-width="1.7"/><path d="M3 9h18M8 4v5" stroke="currentColor" stroke-width="1.7"/></svg>
+              Explorar a plataforma
+            </a>
+          </div>
+          <div class="hero-micro hero-anim" style="--d:.34s">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>7 dias grátis</span>
+            <span>Sem cartão de crédito</span>
+            <span>Cancele quando quiser</span>
+          </div>
+          <div class="hero-proof hero-anim" style="--d:.42s">
+            <div class="avatars" aria-hidden="true">
+              <span class="av-1">MR</span><span class="av-2">AC</span><span class="av-3">JP</span><span class="av-4">LS</span><span class="av-5">BT</span>
+            </div>
+            <div class="proof-text">
+              <strong>Mais de 2.400 empresas já delegam para a Nexa.</strong>
+              <div class="stars"><em>★★★★★</em> 4,9/5 em satisfação</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Prévia do painel da Nexa">
+          <div class="hv-glow" aria-hidden="true"></div>
+          <div class="hv-ring hv-ring-1" aria-hidden="true"></div>
+          <div class="hv-ring hv-ring-2" aria-hidden="true"></div>
+
+          <div class="mock">
+            <div class="mock-bar">
+              <span class="mock-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="mock-title">nexa · painel</span>
+              <span class="mock-live"><i></i> ao vivo</span>
+            </div>
+            <div class="mock-body">
+              <div class="mock-head">
+                <div><p>Grupo Horizonte</p><h3>Seu time de agentes</h3></div>
+                <span class="mock-chip"><i></i> 3 ativos</span>
+              </div>
+
+              <div class="mock-agent">
+                <span class="ma-icon ma-green" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="2" y="5" width="20" height="14" rx="2.5" stroke="currentColor" stroke-width="1.7"/><path d="M2 10h20" stroke="currentColor" stroke-width="1.7"/></svg></span>
+                <div class="ma-info"><strong>Financeiro</strong><span>128 tarefas concluídas hoje</span></div>
+                <span class="ma-bar ma-bar-green"><i style="width:94%"></i></span>
+              </div>
+              <div class="mock-agent">
+                <span class="ma-icon ma-blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 14v-2a8 8 0 0 1 16 0v2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><rect x="2.5" y="12.5" width="4.5" height="7" rx="2" stroke="currentColor" stroke-width="1.7"/><rect x="17" y="12.5" width="4.5" height="7" rx="2" stroke="currentColor" stroke-width="1.7"/></svg></span>
+                <div class="ma-info"><strong>Atendimento</strong><span>342 conversas · SLA 98%</span></div>
+                <span class="ma-bar ma-bar-blue"><i style="width:98%"></i></span>
+              </div>
+              <div class="mock-agent">
+                <span class="ma-icon ma-amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M11 5 5.5 9H3v6h2.5L11 19V5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M15 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+                <div class="ma-info"><strong>Marketing</strong><span>12 campanhas otimizadas</span></div>
+                <span class="ma-bar ma-bar-amber"><i style="width:87%"></i></span>
+              </div>
+
+              <div class="mock-chat">
+                <span class="mock-avatar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span>
+                <p><strong>Nexa</strong> <span data-type="finalizei o resumo diário: 482 tarefas concluídas.|encontrei R$ 12.400 em cobranças recuperáveis.|preparei 3 campanhas para o próximo trimestre.">finalizei o resumo diário: 482 tarefas concluídas.</span><span class="type-caret" aria-hidden="true"></span></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="hv-float hv-float-1">
+            <span class="hf-icon" aria-hidden="true">37h</span>
+            <div><strong>economizadas</strong><span>por mês, em média</span></div>
+          </div>
+          <div class="hv-float hv-float-2">
+            <span class="hf-icon" aria-hidden="true">✓</span>
+            <div><strong>482 tarefas</strong><span>concluídas só hoje</span></div>
+          </div>
+          <div class="hv-float hv-float-3">
+            <span class="hf-icon hf-money" aria-hidden="true">R$</span>
+            <div><strong>12,4k</strong><span>recuperados no mês</span></div>
+          </div>
+        </div>
+      </div>
+      <a class="hero-scroll" href="#beneficios" aria-label="Rolar para benefícios">
+        <span>Role para explorar</span>
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14m-6-6 6 6 6-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </section>
+
+    <!-- ================= LOGOS ================= -->
+    <div class="logos">
+      <div class="container logos-inner">
+        <span class="logos-label">Times que já colocaram a Nexa para trabalhar</span>
+        <div class="logos-marquee" aria-label="Empresas clientes: Horizonte, Northpay, Casa Verde, Lumia, Vértice e Arvo">
+          <div class="logos-track">
+            <span class="lg lg-1"><i></i>HORIZONTE</span>
+            <span class="lg lg-2">northpay</span>
+            <span class="lg lg-3">Casa Verde</span>
+            <span class="lg lg-4">lumia<em>.</em></span>
+            <span class="lg lg-5">◈ vértice</span>
+            <span class="lg lg-6">arvo.</span>
+            <span class="lg lg-1" aria-hidden="true"><i></i>HORIZONTE</span>
+            <span class="lg lg-2" aria-hidden="true">northpay</span>
+            <span class="lg lg-3" aria-hidden="true">Casa Verde</span>
+            <span class="lg lg-4" aria-hidden="true">lumia<em>.</em></span>
+            <span class="lg lg-5" aria-hidden="true">◈ vértice</span>
+            <span class="lg lg-6" aria-hidden="true">arvo.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= BENEFITS (GREEN) ================= -->
+    <section class="benefits" id="beneficios">
+      <div class="container">
+        <div class="benefits-head">
+          <div class="reveal">
+            <span class="eyebrow">Benefícios</span>
+            <h2>Menos operação.<br>Mais resultado.</h2>
+          </div>
+          <p class="reveal">Não é um chat que só responde. É uma IA que executa, aprende com o seu negócio e devolve tempo para o seu time.</p>
+        </div>
+
+        <div class="benefit-grid">
+          <article class="b-card b-wide reveal">
+            <div class="b-flex">
+              <div>
+                <span class="b-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span>
+                <h3>Automatize o operacional</h3>
+                <p>Relatórios, cobranças, e-mails e follow-ups saem da mão do time e passam a rodar sozinhos — com revisão humana quando você quiser.</p>
+              </div>
+              <div class="auto-visual" aria-hidden="true">
+                <div class="auto-num">37h</div>
+                <div class="auto-label">economizadas por mês, em média</div>
+                <div class="auto-bars">
+                  <i style="--h:32%"></i><i style="--h:48%"></i><i style="--h:40%"></i><i style="--h:63%"></i><i style="--h:55%"></i><i style="--h:78%"></i><i style="--h:70%"></i><i style="--h:92%"></i><i style="--h:100%"></i>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="b-card b-half reveal">
+            <span class="b-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 13v-1.5a8 8 0 0 1 16 0V13" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><rect x="2.5" y="12" width="4.5" height="7.5" rx="2.2" stroke="currentColor" stroke-width="1.7"/><rect x="17" y="12" width="4.5" height="7.5" rx="2.2" stroke="currentColor" stroke-width="1.7"/><path d="M19.5 19.5a3.5 3.5 0 0 1-3.5 2h-1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+            <h3>Atendimento que nunca dorme</h3>
+            <p>Respostas em segundos, 24 horas por dia, no tom da sua marca. Seu cliente não espera.</p>
+            <div class="chat-demo" aria-hidden="true">
+              <div class="cd-msg cd-user">Preciso do resumo do financeiro de hoje.</div>
+              <div class="cd-msg cd-ai">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+                <span>Conciliação em dia. 3 cobranças vencem hoje — já enviei os lembretes.</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="b-card reveal">
+            <span class="b-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M3 3v18h18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M7 16v-4M12 16V8M17 16v-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+            <h3>Dados que viram decisão</h3>
+            <p>Resumos diários, alertas e insights em tempo real. Menos planilha, mais clareza.</p>
+            <div class="mini-insight" aria-hidden="true">
+              <span class="trend"><svg viewBox="0 0 24 24" fill="none"><path d="m3 17 6-6 4 4 8-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h6v6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <p>Fluxo de caixa <b>+14%</b> acima da meta desta semana.</p>
+            </div>
+          </article>
+
+          <article class="b-card reveal">
+            <span class="b-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M21 11.5a8.5 8.5 0 0 1-12.3 7.6L3 21l1.9-5.7A8.5 8.5 0 1 1 21 11.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8.5 10.5h7M8.5 14h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+            <h3>Conversa natural</h3>
+            <p>Sem prompts complicados: peça do jeito que você fala, em português, e a IA entende o contexto da empresa.</p>
+            <div class="prompt-demo" aria-hidden="true">
+              <p>“Resume meu dia e prioriza o que importa.”</p>
+              <span class="caret"></span>
+              <span class="send-mini"><svg viewBox="0 0 24 24" fill="none"><path d="M12 19V5m-6 6 6-6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </div>
+          </article>
+
+          <article class="b-card reveal">
+            <span class="b-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M10 13a5 5 0 0 0 7.1.4l3-3a5 5 0 0 0-7.1-7.1l-1.7 1.7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M14 11a5 5 0 0 0-7.1-.4l-3 3a5 5 0 0 0 7.1 7.1l1.7-1.7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+            <h3>Conectada ao seu stack</h3>
+            <p>Slack, Notion, Gmail, WhatsApp e mais de 40 ferramentas. A Nexa trabalha onde o seu time já está.</p>
+            <div class="chips">
+              <a class="chip" href="integracoes.html">Slack</a><a class="chip" href="integracoes.html">Notion</a><a class="chip" href="integracoes.html">Gmail</a><a class="chip" href="integracoes.html">WhatsApp</a><a class="chip" href="integracoes.html">Drive</a><a class="chip" href="integracoes.html"><b>+40</b></a>
+            </div>
+          </article>
+
+          <div class="trust reveal">
+            <span class="trust-title">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Segurança de nível empresarial
+            </span>
+            <ul>
+              <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>LGPD by design</li>
+              <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Criptografia em trânsito e em repouso</li>
+              <li><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Isolamento por empresa</li>
+              <li><a href="seguranca.html">99,9% de uptime</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="benefits-foot reveal">
+          <p>Quer ver isso rodando com os dados da sua empresa?</p>
+          <a class="btn btn-lime" href="app.html">Ver demonstração
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HOW IT WORKS ================= -->
+    <section class="how" id="como-funciona">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Como funciona</span>
+          <h2>Do primeiro clique ao<br>primeiro resultado.</h2>
+          <p>Sem projeto de meses, sem time técnico dedicado. A Nexa entra em operação em poucos dias.</p>
+        </div>
+
+        <div class="steps">
+          <article class="step reveal">
+            <span class="step-num">01</span>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M9 7H6a4 4 0 0 0 0 8h3M15 7h3a4 4 0 0 1 0 8h-3M8 11h8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Conecte sua empresa</h3>
+            <p>Integre e-mail, WhatsApp, CRM, financeiro e as ferramentas que seu time já usa. A Nexa aprende o contexto do seu negócio.</p>
+            <div class="step-mini">
+              <span class="sm-dot"></span> Slack, Gmail, Notion e +40
+            </div>
+          </article>
+
+          <article class="step reveal">
+            <span class="step-num">02</span>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Escolha os agentes</h3>
+            <p>Contrate agentes para Financeiro, Atendimento, Marketing ou qualquer processo. Cada um com função, tom e limites claros.</p>
+            <div class="step-mini">
+              <span class="sm-dot"></span> 3 setores prontos para usar
+            </div>
+          </article>
+
+          <article class="step reveal">
+            <span class="step-num">03</span>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M3 17l6-6 4 4 8-8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h6v6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Delegue e acompanhe</h3>
+            <p>Um painel único mostra o que foi feito, o impacto e o que precisa da sua aprovação. Você no controle, sem microgerenciar.</p>
+            <div class="step-mini">
+              <span class="sm-dot"></span> Relatórios e aprovações humanas
+            </div>
+          </article>
+        </div>
+
+        <div class="how-cta reveal">
+          <div>
+            <strong>Pronto para delegar a primeira tarefa?</strong>
+            <span>Leva menos de 2 minutos para começar.</span>
+          </div>
+          <div class="how-actions">
+            <a class="btn btn-dark" href="cadastro.html">Criar conta grátis
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-quiet" href="ajuda.html">Ver guia rápido</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STATS ================= -->
+    <section class="stats-band">
+      <div class="container stats-grid">
+        <div class="stat reveal">
+          <strong><span data-count="2400" data-suffix="+">2.400+</span></strong>
+          <span>empresas usando a Nexa</span>
+        </div>
+        <div class="stat reveal">
+          <strong><span data-count="37" data-suffix="h">37h</span></strong>
+          <span>economizadas por mês, em média</span>
+        </div>
+        <div class="stat reveal">
+          <strong><span data-count="98.2" data-decimals="1" data-suffix="%">98,2%</span></strong>
+          <span>de tarefas concluídas sem retrabalho</span>
+        </div>
+        <div class="stat reveal">
+          <strong>24/7</strong>
+          <span>de operação, sem pausa</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="testimonials">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Quem já delegou</span>
+          <h2>Resultados que aparecem<br>no dia a dia.</h2>
+          <p>Histórias reais de times que trocaram operação manual por agentes que executam.</p>
+        </div>
+
+        <div class="testi-grid">
+          <article class="testi-card reveal">
+            <div class="testi-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>“A conciliação bancária saiu da agenda do time. Hoje a Nexa fecha o dia e só nos manda o resumo com o que precisa de decisão.”</blockquote>
+            <div class="testi-person">
+              <span class="testi-avatar" style="--av:#14684A">MR</span>
+              <div><strong>Marina Rocha</strong><span>COO · Grupo Horizonte</span></div>
+            </div>
+            <div class="testi-metric"><strong>−37h</strong><span>de trabalho manual por mês</span></div>
+          </article>
+
+          <article class="testi-card reveal">
+            <div class="testi-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>“O atendimento virou outra operação. Respostas em segundos, no nosso tom, e o time de CX finalmente cuida dos casos complexos.”</blockquote>
+            <div class="testi-person">
+              <span class="testi-avatar" style="--av:#3E7CA6">AC</span>
+              <div><strong>André Costa</strong><span>Head de CX · Northpay</span></div>
+            </div>
+            <div class="testi-metric"><strong>98%</strong><span>de SLA cumprido</span></div>
+          </article>
+
+          <article class="testi-card reveal">
+            <div class="testi-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>“A Nexa testa variações, pausa o que não performa e escala o que funciona. Nosso ROAS subiu sem aumentar o time de mídia.”</blockquote>
+            <div class="testi-person">
+              <span class="testi-avatar" style="--av:#C98A2E">LS</span>
+              <div><strong>Luiza Salles</strong><span>CMO · Casa Verde</span></div>
+            </div>
+            <div class="testi-metric"><strong>3,1x</strong><span>de ROAS médio</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRICING (RED) ================= -->
+    <section class="pricing" id="planos">
+      <div class="container pricing-inner">
+        <div class="pricing-head reveal">
+          <span class="eyebrow">Planos</span>
+          <h2>Planos que cabem no começo.<br>E no crescimento.</h2>
+          <p>Comece com um agente e escale conforme a operação cresce. Todos os planos têm 7 dias grátis, sem cartão de crédito.</p>
+          <div class="billing" role="group" aria-label="Periodicidade da cobrança">
+            <button type="button" class="is-active" data-billing="monthly" aria-pressed="true">Mensal</button>
+            <button type="button" data-billing="annual" aria-pressed="false">Anual <span class="save">−20%</span></button>
+          </div>
+        </div>
+
+        <div class="plans">
+          <article class="plan reveal">
+            <div class="plan-name">
+              <span class="pn-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+              Básico
+            </div>
+            <p class="plan-desc">Para quem quer delegar as primeiras tarefas.</p>
+            <div class="plan-price">
+              <span class="cur">R$</span>
+              <span class="amt" data-monthly="49" data-annual="39">49</span>
+              <span class="per">/mês</span>
+            </div>
+            <p class="plan-billing">cobrado mensalmente</p>
+            <div class="plan-divider"></div>
+            <ul class="plan-features">
+              <li><span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>1 agente de IA ativo</li>
+              <li><span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>500 tarefas por mês</li>
+              <li><span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Chat com ideias e dúvidas</li>
+              <li><span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Resumos diários automáticos</li>
+              <li><span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Suporte por e-mail</li>
+            </ul>
+            <a class="btn btn-dark" href="cadastro.html?plano=basico">Começar grátis
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+
+          <article class="plan plan-featured reveal">
+            <span class="plan-badge">✦ Mais popular</span>
+            <div class="plan-name">
+              <span class="pn-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/></svg></span>
+              Pro
+            </div>
+            <p class="plan-desc">Para operações que já não podem esperar.</p>
+            <div class="plan-price">
+              <span class="cur">R$</span>
+              <span class="amt" data-monthly="149" data-annual="119">149</span>
+              <span class="per">/mês</span>
+            </div>
+            <p class="plan-billing">cobrado mensalmente</p>
+            <div class="plan-divider"></div>
+            <ul class="plan-features">
+              <li><span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>5 agentes de IA ativos</li>
+              <li><span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>5.000 tarefas por mês</li>
+              <li><span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Dashboard e dados em tempo real</li>
+              <li><span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Integrações: Slack, Notion e Gmail</li>
+              <li><span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Automações personalizadas</li>
+              <li><span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Suporte prioritário</li>
+            </ul>
+            <a class="btn btn-dark" href="cadastro.html?plano=pro">Assinar o Pro
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+
+          <article class="plan reveal">
+            <div class="plan-name">
+              <span class="pn-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m12 2 2.6 7.4L22 12l-7.4 2.6L12 22l-2.6-7.4L2 12l7.4-2.6L12 2Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span>
+              Ultra
+            </div>
+            <p class="plan-desc">Para empresas que rodam com IA de ponta a ponta.</p>
+            <div class="plan-price">
+              <span class="cur">R$</span>
+              <span class="amt" data-monthly="399" data-annual="319">399</span>
+              <span class="per">/mês</span>
+            </div>
+            <p class="plan-billing">cobrado mensalmente</p>
+            <div class="plan-divider"></div>
+            <ul class="plan-features">
+              <li><span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Agentes ilimitados</li>
+              <li><span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Tarefas ilimitadas</li>
+              <li><span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>SSO e permissões avançadas</li>
+              <li><span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>SLA de 99,9% e suporte 24/7</li>
+              <li><span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Gerente de sucesso dedicado</li>
+              <li><span class="chk"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Onboarding e treinamento do time</li>
+            </ul>
+            <a class="btn btn-outline" href="cadastro.html?plano=ultra">Assinar o Ultra
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+        </div>
+
+        <p class="plan-footnote" data-price-note>Preços mensais, sem fidelidade. Cancele quando quiser. Precisa de algo sob medida? <a href="contato.html">Fale com a nossa equipe.</a></p>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="faq-section" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-head reveal">
+          <span class="eyebrow">Dúvidas frequentes</span>
+          <h2>Tudo o que você<br>precisa saber.</h2>
+          <p>Não encontrou a resposta? <a href="ajuda.html">Visite a central de ajuda</a> ou <a href="contato.html">fale com a gente</a>.</p>
+        </div>
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">Preciso saber programar para usar a Nexa?<span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-a"><p>Não. Você configura tudo pelo painel, em português, conversando com a Nexa. Integrações técnicas e automações mais complexas podem contar com nosso time de onboarding.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">Meus dados são usados para treinar modelos?<span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-a"><p>Não. Os dados da sua empresa são isolados por workspace e usados apenas para executar as tarefas que você pedir. Não treinamos modelos públicos com informações de clientes.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">Quanto tempo leva para implantar?<span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-a"><p>As primeiras automações costumam entrar no ar no mesmo dia. Integrações e agentes personalizados levam de 2 a 10 dias, dependendo da complexidade e das aprovações internas.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">A Nexa substitui o meu time?<span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-a"><p>Ela assume tarefas repetitivas para o seu time cuidar do que exige julgamento, relação e estratégia. Você define o que a IA pode executar sozinha e o que precisa de aprovação humana.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">Como funciona o teste de 7 dias?<span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-a"><p>Você cria a conta sem cartão, conecta uma ferramenta e testa um agente completo por 7 dias. Se não fizer sentido, é só não assinar — nada é cobrado automaticamente.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">Posso cancelar quando quiser?<span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-a"><p>Sim. Os planos são mensais ou anuais, sem multa de cancelamento. Você continua com acesso até o fim do período já pago.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-cta reveal">
+        <div>
+          <span class="eyebrow">Comece agora</span>
+          <h2>Sua próxima contratação pode ser uma IA.</h2>
+          <p class="footer-cta-sub">Crie sua conta em 2 minutos. Teste por 7 dias, sem cartão de crédito.</p>
+        </div>
+        <div class="footer-cta-actions">
+          <a class="btn btn-lime" href="cadastro.html">Começar grátis agora
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-footer-ghost" href="contato.html">Falar com vendas</a>
+        </div>
+      </div>
+
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="logo" href="index.html" aria-label="Nexa — página inicial">
+            <span class="logo-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+            </span>
+            <span class="logo-word">nexa<span class="logo-dot">.</span></span>
+          </a>
+          <p>Inteligência artificial que trabalha de verdade. Agentes que assumem o operacional da sua empresa para o seu time cuidar do que importa.</p>
+          <form class="newsletter" data-form data-success="Inscrição confirmada. Você vai receber nossos próximos insights.">
+            <label class="sr-only" for="newsletterEmail">Seu e-mail de trabalho</label>
+            <input id="newsletterEmail" type="email" name="email" placeholder="Seu e-mail de trabalho" required>
+            <button class="btn btn-lime" type="submit">Assinar</button>
+            <p class="newsletter-note" data-form-success hidden></p>
+          </form>
+        </div>
+
+        <div class="footer-col">
+          <h4>Produto</h4>
+          <a href="index.html#beneficios">Benefícios</a>
+          <a href="index.html#como-funciona">Como funciona</a>
+          <a href="index.html#planos">Planos</a>
+          <a href="integracoes.html">Integrações</a>
+          <a href="app.html">Plataforma</a>
+        </div>
+        <div class="footer-col">
+          <h4>Empresa</h4>
+          <a href="sobre.html">Sobre a Nexa</a>
+          <a href="carreiras.html">Carreiras</a>
+          <a href="contato.html">Contato</a>
+          <a href="status.html">Status</a>
+        </div>
+        <div class="footer-col">
+          <h4>Recursos</h4>
+          <a href="ajuda.html">Central de ajuda</a>
+          <a href="seguranca.html">Segurança</a>
+          <a href="ajuda.html#primeiros-passos">Primeiros passos</a>
+          <a href="integracoes.html">Catálogo de apps</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="legal.html#privacidade">Privacidade</a>
+          <a href="legal.html#termos">Termos de uso</a>
+          <a href="seguranca.html#lgpd">LGPD</a>
+          <a href="legal.html#cookies">Cookies</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Nexa IA. Todos os direitos reservados.</span>
+        <a class="footer-status" href="status.html"><i></i> Todos os sistemas operacionais</a>
+        <span class="made"><i></i> Feito no Brasil</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>
