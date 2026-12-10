@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IntegraÃ§Ãµes â€” Nexa</title>
+  <meta name="description" content="Conecte Slack, Gmail, WhatsApp, Notion, ERPs e mais de 40 ferramentas aos agentes da Nexa.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23C9F66B'/%3E%3Cpath d='M16 8v16M8 16h16M10.3 10.3l11.4 11.4M21.7 10.3 10.3 21.7' stroke='%230E1B15' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css">
+  
+</head>
+<body class="subpage page-integrations">
+  <header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a class="logo" href="index.html" aria-label="Nexa — página inicial">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      </span>
+      <span class="logo-word">nexa<span class="logo-dot">.</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Navegação principal">
+      <a href="index.html#beneficios">Benefícios</a>
+      <a href="index.html#como-funciona">Como funciona</a>
+      <a href="index.html#planos">Planos</a>
+      <a href="app.html">Plataforma</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="login" href="login.html">Entrar</a>
+      <a class="btn btn-lime" href="cadastro.html">Começar grátis
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html#beneficios">Benefícios</a>
+    <a href="index.html#como-funciona">Como funciona</a>
+    <a href="index.html#planos">Planos</a>
+    <a href="app.html">Plataforma</a>
+    <a href="login.html">Entrar</a>
+    <a class="btn btn-lime" href="cadastro.html">Começar grátis</a>
+  </div>
+</header>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Você está aqui">
+          <a href="index.html">Início</a><span>/</span><span aria-current="page">Integrações</span>
+        </nav>
+        <span class="eyebrow">Integrações</span>
+        <h1>Seu stack continua. A Nexa <span class="hl">entra nele</span>.</h1>
+        <p class="page-lede">Conecte as ferramentas que o seu time já usa. A Nexa lê o contexto, executa tarefas e devolve o resultado onde você trabalha.</p>
+        <div class="hero-micro">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>+40 integrações nativas</span>
+          <span>OAuth seguro</span>
+          <span>Sem código</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="section-head row reveal">
+          <div>
+            <span class="eyebrow">Catálogo</span>
+            <h2 style="font-size:clamp(30px,3.8vw,44px);line-height:1.05;letter-spacing:-.04em;margin-top:14px">Encontre a sua<br>ferramenta.</h2>
+          </div>
+          <p>Não achou? <a href="contato.html" style="color:var(--green);font-weight:600">Peça uma integração</a>. Avaliamos novos conectores toda semana.</p>
+        </div>
+
+        <div class="integrations-toolbar">
+          <div class="filter-chips" role="group" aria-label="Filtrar por categoria" style="display:flex;gap:6px;flex-wrap:wrap">
+            <button type="button" class="filter-chip is-active" data-filter-cat="Todos">Todos</button>
+            <button type="button" class="filter-chip" data-filter-cat="Comunicação">Comunicação</button>
+            <button type="button" class="filter-chip" data-filter-cat="CRM &amp; Vendas">CRM &amp; Vendas</button>
+            <button type="button" class="filter-chip" data-filter-cat="Financeiro">Financeiro</button>
+            <button type="button" class="filter-chip" data-filter-cat="Marketing">Marketing</button>
+            <button type="button" class="filter-chip" data-filter-cat="Produtividade">Produtividade</button>
+            <button type="button" class="filter-chip" data-filter-cat="Dados">Dados</button>
+          </div>
+          <div style="flex:1"></div>
+          <label class="sr-only" for="integrationSearch">Buscar integração</label>
+          <input id="integrationSearch" type="search" placeholder="Buscar integração..." data-filter-input style="border:1px solid rgba(14,27,21,.14);background:#fff;border-radius:999px;padding:9px 15px;font-family:var(--font-body);font-size:12px;min-width:220px;outline:none">
+        </div>
+
+        <div class="integration-grid">
+          <article class="integration-card" data-filter-item data-cat="Comunicação">
+            <span class="integration-logo" style="--brand:#4A154B">S</span>
+            <strong>Slack</strong><span>Mensagens, aprovações e alertas</span>
+            <span class="int-tag ready">Nativo</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="Comunicação">
+            <span class="integration-logo" style="--brand:#D93025">G</span>
+            <strong>Gmail</strong><span>Leitura, rascunhos e respostas</span>
+            <span class="int-tag ready">Nativo</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="Comunicação">
+            <span class="integration-logo" style="--brand:#25D366">W</span>
+            <strong>WhatsApp</strong><span>Atendimento e notificações</span>
+            <span class="int-tag ready">Nativo</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="Comunicação">
+            <span class="integration-logo" style="--brand:#5059C9">T</span>
+            <strong>Microsoft Teams</strong><span>Reuniões e canais internos</span>
+            <span class="int-tag">Beta</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="Comunicação">
+            <span class="integration-logo" style="--brand:#0078D4">O</span>
+            <strong>Outlook</strong><span>E-mail e calendário corporativo</span>
+            <span class="int-tag ready">Nativo</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="Comunicação">
+            <span class="integration-logo" style="--brand:#1F8DED">I</span>
+            <strong>Intercom</strong><span>Chat e base de conhecimento</span>
+            <span class="int-tag">Beta</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="Comunicação">
+            <span class="integration-logo" style="--brand:#03363D">Z</span>
+            <strong>Zendesk</strong><span>Tickets e SLA de atendimento</span>
+            <span class="int-tag ready">Nativo</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="CRM &amp; Vendas">
+            <span class="integration-logo" style="--brand:#FF7A59">H</span>
+            <strong>HubSpot</strong><span>Leads, negócios e automações</span>
+            <span class="int-tag ready">Nativo</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="CRM &amp; Vendas">
+            <span class="integration-logo" style="--brand:#00A1E0">S</span>
+            <strong>Salesforce</strong><span>Pipeline e histórico de clientes</span>
+            <span class="int-tag ready">Nativo</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="CRM &amp; Vendas">
+            <span class="integration-logo" style="--brand:#1A1A1A">P</span>
+            <strong>Pipedrive</strong><span>Funil de vendas e follow-ups</span>
+            <span class="int-tag">Beta</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="CRM &amp; Vendas">
+            <span class="integration-logo" style="--brand:#00A3E0">R</span>
+            <strong>RD Station</strong><span>Marketing e automação de leads</span>
+            <span class="int-tag ready">Nativo</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="Financeiro">
+            <span class="integration-logo" style="--brand:#635BFF">S</span>
+            <strong>Stripe</strong><span>Cobranças e assinaturas</span>
+            <span class="int-tag ready">Nativo</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="Financeiro">
+            <span class="integration-logo" style="--brand:#00A1E0">M</span>
+            <strong>Mercado Pago</strong><span>Pagamentos e conciliação</span>
+            <span class="int-tag ready">Nativo</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="Financeiro">
+            <span class="integration-logo" style="--brand:#2CA01C">Q</span>
+            <strong>QuickBooks</strong><span>Contabilidade e fluxo de caixa</span>
+            <span class="int-tag">Beta</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="Financeiro">
+            <span class="integration-logo" style="--brand:#0077C8">C</span>
+            <strong>Conta Azul</strong><span>Gestão financeira e NF-e</span>
+            <span class="int-tag ready">Nativo</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="Financeiro">
+            <span class="integration-logo" style="--brand:#0F62FE">O</span>
+            <strong>Omie</strong><span>ERP, estoque e financeiro</span>
+            <span class="int-tag">Beta</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="Marketing">
+            <span class="integration-logo" style="--brand:#0866FF">M</span>
+            <strong>Meta Ads</strong><span>Campanhas e públicos</span>
+            <span class="int-tag ready">Nativo</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="Marketing">
+            <span class="integration-logo" style="--brand:#4285F4">G</span>
+            <strong>Google Ads</strong><span>Anúncios e palavras-chave</span>
+            <span class="int-tag ready">Nativo</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="Marketing">
+            <span class="integration-logo" style="--brand:#E4405F">I</span>
+            <strong>Instagram</strong><span>Conteúdo e mensagens diretas</span>
+            <span class="int-tag">Beta</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="Marketing">
+            <span class="integration-logo" style="--brand:#96BF48">S</span>
+            <strong>Shopify</strong><span>Catálogo, pedidos e clientes</span>
+            <span class="int-tag">Beta</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="Produtividade">
+            <span class="integration-logo" style="--brand:#111111">N</span>
+            <strong>Notion</strong><span>Documentação e bases internas</span>
+            <span class="int-tag ready">Nativo</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="Produtividade">
+            <span class="integration-logo" style="--brand:#1FA463">D</span>
+            <strong>Google Drive</strong><span>Arquivos, planilhas e docs</span>
+            <span class="int-tag ready">Nativo</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="Produtividade">
+            <span class="integration-logo" style="--brand:#4285F4">C</span>
+            <strong>Google Calendar</strong><span>Agenda e disponibilidade</span>
+            <span class="int-tag ready">Nativo</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="Produtividade">
+            <span class="integration-logo" style="--brand:#0079BF">T</span>
+            <strong>Trello</strong><span>Cards e fluxos de trabalho</span>
+            <span class="int-tag">Beta</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="Produtividade">
+            <span class="integration-logo" style="--brand:#F06A6A">A</span>
+            <strong>Asana</strong><span>Tarefas e projetos</span>
+            <span class="int-tag">Beta</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="Produtividade">
+            <span class="integration-logo" style="--brand:#0052CC">J</span>
+            <strong>Jira</strong><span>Issues e sprints de produto</span>
+            <span class="int-tag">Beta</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="Dados">
+            <span class="integration-logo" style="--brand:#24292F">G</span>
+            <strong>GitHub</strong><span>Repositórios e pull requests</span>
+            <span class="int-tag">Beta</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="Dados">
+            <span class="integration-logo" style="--brand:#3ECF8E">S</span>
+            <strong>Supabase</strong><span>Banco de dados e autenticação</span>
+            <span class="int-tag">Beta</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="Dados">
+            <span class="integration-logo" style="--brand:#336791">P</span>
+            <strong>PostgreSQL</strong><span>Consultas e sincronização</span>
+            <span class="int-tag">Beta</span>
+          </article>
+          <article class="integration-card" data-filter-item data-cat="Dados">
+            <span class="integration-logo" style="--brand:#FF4F00">Z</span>
+            <strong>Zapier</strong><span>Conecte qualquer outro app</span>
+            <span class="int-tag ready">Nativo</span>
+          </article>
+        </div>
+        <div class="integrations-empty" data-filter-empty hidden>Nenhuma integração encontrada. Tente outra categoria ou <a href="contato.html" style="color:var(--green);font-weight:600">peça uma integração</a>.</div>
+      </div>
+    </section>
+
+    <section class="page-section alt">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Como conectar</span>
+          <h2>Três cliques e<br>o agente já trabalha.</h2>
+          <p>Autenticação segura via OAuth, permissões granulares e desconexão a qualquer momento.</p>
+        </div>
+        <div class="grid-3">
+          <article class="icon-card reveal">
+            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M9 7H6a4 4 0 0 0 0 8h3M15 7h3a4 4 0 0 1 0 8h-3M8 11h8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+            <h3>1. Escolha o app</h3>
+            <p>No painel, abra Integrações e encontre a ferramenta pelo nome ou categoria.</p>
+          </article>
+          <article class="icon-card reveal">
+            <span class="ic lime" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3>2. Autorize com segurança</h3>
+            <p>Você escolhe quais permissões conceder. A Nexa só acessa o que a tarefa precisa.</p>
+          </article>
+          <article class="icon-card reveal">
+            <span class="ic ink" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span>
+            <h3>3. Delegue a tarefa</h3>
+            <p>Peça em linguagem natural. O agente executa no app e registra tudo na auditoria.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section compact">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <h2>Sua ferramenta não está na lista?</h2>
+            <p>Conte qual é. Avaliamos novas integrações toda semana e podemos usar webhooks para o seu caso.</p>
+          </div>
+          <a class="btn btn-lime" href="contato.html">Pedir integração
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+  <div class="container">
+    <div class="footer-cta reveal">
+      <div>
+        <span class="eyebrow">Comece agora</span>
+        <h2>Sua próxima contratação pode ser uma IA.</h2>
+        <p class="footer-cta-sub">Crie sua conta em 2 minutos. Teste por 7 dias, sem cartão de crédito.</p>
+      </div>
+      <div class="footer-cta-actions">
+        <a class="btn btn-lime" href="cadastro.html">Começar grátis agora
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn btn-footer-ghost" href="contato.html">Falar com vendas</a>
+      </div>
+    </div>
+
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="logo" href="index.html" aria-label="Nexa — página inicial">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </span>
+          <span class="logo-word">nexa<span class="logo-dot">.</span></span>
+        </a>
+        <p>Inteligência artificial que trabalha de verdade. Agentes que assumem o operacional da sua empresa para o seu time cuidar do que importa.</p>
+        <form class="newsletter" data-form data-success="Inscrição confirmada. Você vai receber nossos próximos insights.">
+          <label class="sr-only" for="newsletterEmail">Seu e-mail de trabalho</label>
+          <input id="newsletterEmail" type="email" name="email" placeholder="Seu e-mail de trabalho" required>
+          <button class="btn btn-lime" type="submit">Assinar</button>
+          <p class="newsletter-note" data-form-success hidden></p>
+        </form>
+      </div>
+
+      <div class="footer-col">
+        <h4>Produto</h4>
+        <a href="index.html#beneficios">Benefícios</a>
+        <a href="index.html#como-funciona">Como funciona</a>
+        <a href="index.html#planos">Planos</a>
+        <a href="integracoes.html">Integrações</a>
+        <a href="app.html">Plataforma</a>
+      </div>
+      <div class="footer-col">
+        <h4>Empresa</h4>
+        <a href="sobre.html">Sobre a Nexa</a>
+        <a href="carreiras.html">Carreiras</a>
+        <a href="contato.html">Contato</a>
+        <a href="status.html">Status</a>
+      </div>
+      <div class="footer-col">
+        <h4>Recursos</h4>
+        <a href="ajuda.html">Central de ajuda</a>
+        <a href="seguranca.html">Segurança</a>
+        <a href="ajuda.html#primeiros-passos">Primeiros passos</a>
+        <a href="integracoes.html">Catálogo de apps</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="legal.html#privacidade">Privacidade</a>
+        <a href="legal.html#termos">Termos de uso</a>
+        <a href="seguranca.html#lgpd">LGPD</a>
+        <a href="legal.html#cookies">Cookies</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Nexa IA. Todos os direitos reservados.</span>
+      <a class="footer-status" href="status.html"><i></i> Todos os sistemas operacionais</a>
+      <span class="made"><i></i> Feito no Brasil</span>
+    </div>
+  </div>
+</footer>
+  <script src="site.js"></script>
+  
+</body>
+</html>
