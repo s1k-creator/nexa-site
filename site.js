@@ -256,7 +256,8 @@
         const success = form.closest('section, .form-wrap, .newsletter')?.querySelector('[data-form-success]');
         if (success) {
           success.hidden = false;
-          success.textContent = message;
+          const textTarget = success.querySelector('span') || success;
+          textTarget.textContent = message;
           success.classList.add('is-visible');
           form.hidden = true;
         } else {
