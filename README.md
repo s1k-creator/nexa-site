@@ -1,18 +1,40 @@
 # Nexa — site demo
 
-Landing page e painel de uma IA fictícia para empresas, feitos em HTML, CSS e JavaScript puros (sem build).
+Site de uma IA fictícia para empresas: landing page, páginas institucionais, autenticação demo e painel com agentes, chat e dashboard. Feito em HTML, CSS e JavaScript puros (sem build).
+
+**No ar:** https://s1k-creator.github.io/nexa-site/
 
 ## Páginas
 
-- `index.html` — landing com benefícios e planos (Básico, Pro e Ultra)
-- `app.html` — painel da IA com setores, chat e dashboard (`#dashboard`)
+| Arquivo | Conteúdo |
+| --- | --- |
+| `index.html` | Landing: benefícios, como funciona, planos e FAQ |
+| `app.html` | Painel da IA: setores, chat e aba `#dashboard` |
+| `setor.html` | Detalhe do setor (`?setor=financeiro`, `atendimento`, `marketing`, `vendas`...) |
+| `sobre.html` | Sobre a Nexa |
+| `integracoes.html` | Catálogo de integrações com filtros |
+| `seguranca.html` | Segurança, privacidade e LGPD |
+| `ajuda.html` | Central de ajuda |
+| `status.html` | Status dos sistemas |
+| `carreiras.html` | Vagas e cultura |
+| `contato.html` | Canais de contato |
+| `legal.html` | Privacidade, termos e cookies |
+| `login.html` / `cadastro.html` | Autenticação demo |
 
 ## Rodar localmente
 
-Basta abrir `index.html` no navegador. Não precisa de servidor.
+Abra `index.html` no navegador. Não precisa de servidor nem de instalação.
 
-## Publicação
+## Estrutura
 
-Site publicado via GitHub Pages: https://s1k-creator.github.io/nexa-site/
+- `styles.css` — estilos da landing
+- `pages.css` — estilos das páginas institucionais
+- `auth.css` — estilos de login/cadastro
+- `app.css` / `sector.css` — painel e páginas de setor
+- `site.js` — interações do site (menu, planos, filtros, formulários)
+- `_content/`, `_partials/`, `_build.ps1` — fontes e gerador das páginas institucionais (não publicados)
+- `_backup/` — cópias de segurança locais (não publicadas)
 
-> Todos os dados, agentes e respostas do chat são fictícios.
+## Aviso
+
+Todos os dados, agentes, preços e respostas do chat são fictícios. É um projeto de demonstração.
