@@ -337,10 +337,53 @@
       }
     };
 
+    function genericSector(name) {
+      return {
+        name, color: '#3F6B5A', cls: 'sc-fin',
+        icon: '<path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>',
+        agent: `Nexa ${name}`,
+        role: `Agente de ${name.toLowerCase()} · operação assistida`,
+        desc: 'Tarefas do setor organizadas, executadas e revisadas com você no controle.',
+        status: 'Agente ativo', last: 'Última ação há 3 min',
+        kpis: [
+          { label: 'Tarefas hoje', value: '36', foot: '+8% vs. ontem', tone: 'up' },
+          { label: 'Eficiência', value: '91%', foot: '+2pp no mês', tone: 'up' },
+          { label: 'Horas economizadas', value: '7h', foot: 'no setor hoje', tone: 'up' },
+          { label: 'Aprovações pendentes', value: '2', foot: 'aguardando você', tone: 'wait' }
+        ],
+        stats: { tasks: '36', rate: '91%', saved: '7h' },
+        permissions: ['Executar tarefas do setor', 'Consultar dados autorizados', 'Registrar cada ação na auditoria', 'Escalar casos fora do escopo'],
+        series: {
+          today: { label: 'Hoje · 36 tarefas', values: [12, 18, 15, 24, 20, 28, 25, 32, 27, 34, 31, 36], labels: ['8h', '9h', '10h', '11h', '12h', '13h', '14h', '15h', '16h', '17h', '18h', '19h'] },
+          '7d': { label: 'Últimos 7 dias · 214 tarefas', values: [28, 34, 31, 38, 36, 42, 26], labels: ['Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb', 'Dom'] }
+        },
+        tasks: [
+          { title: 'Organizar as solicitações do dia', status: 'done', statusLabel: 'Concluída', impact: '−45 min', time: 'há 6 min' },
+          { title: 'Executar 8 tarefas recorrentes', status: 'done', statusLabel: 'Concluída', impact: '−2h de trabalho', time: 'há 24 min' },
+          { title: 'Revisar 2 casos fora do padrão', status: 'wait', statusLabel: 'Aguardando aprovação', impact: '—', time: 'há 40 min' },
+          { title: 'Preparar resumo do setor', status: 'run', statusLabel: 'Em andamento', impact: '—', time: 'agora' },
+          { title: 'Atualizar registros internos', status: 'done', statusLabel: 'Concluída', impact: '+14 registros', time: 'há 1 h' },
+          { title: 'Escalar 1 solicitação ao responsável', status: 'run', statusLabel: 'Em andamento', impact: '—', time: 'há 2 h' }
+        ],
+        automations: [
+          { name: 'Rotina diária do setor', meta: 'Todo dia às 9h', on: true },
+          { name: 'Resumo de pendências', meta: 'Todo dia às 18h', on: true },
+          { name: 'Escalonamento de casos', meta: 'Quando fora do escopo', on: true },
+          { name: 'Relatório semanal', meta: 'Segunda-feira às 8h', on: false }
+        ],
+        learnings: [
+          'As solicitações se concentram no início da manhã; o agente prioriza a fila nesse período.',
+          'Casos fora do escopo são escalados com contexto e histórico para agilizar a revisão.',
+          'Tarefas recorrentes já rodam sem aprovação; ações sensíveis sempre pedem revisão.'
+        ]
+      };
+    }
+
     const params = new URLSearchParams(location.search);
-    const key = (params.get('setor') || 'financeiro').toLowerCase();
-    const data = sectors[key] || sectors.financeiro;
-    const sectorKey = sectors[key] ? key : 'financeiro';
+    const rawSector = (params.get('setor') || 'Financeiro').trim();
+    const key = rawSector.toLowerCase();
+    const displaySector = rawSector.charAt(0).toUpperCase() + rawSector.slice(1);
+    const data = sectors[key] || genericSector(displaySector || 'Operações');
     const planNames = { basico: 'Plano Básico', pro: 'Plano Pro', ultra: 'Plano Ultra' };
     const planBadge = $('#planBadge');
     if (planBadge) planBadge.textContent = planNames[params.get('plano')] || 'Plano Pro';
