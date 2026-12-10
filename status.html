@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Status dos sistemas â€” Nexa</title>
+  <meta name="description" content="Disponibilidade em tempo real dos serviÃ§os da Nexa.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23C9F66B'/%3E%3Cpath d='M16 8v16M8 16h16M10.3 10.3l11.4 11.4M21.7 10.3 10.3 21.7' stroke='%230E1B15' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css">
+  
+</head>
+<body class="subpage page-status">
+  <header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a class="logo" href="index.html" aria-label="Nexa — página inicial">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      </span>
+      <span class="logo-word">nexa<span class="logo-dot">.</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Navegação principal">
+      <a href="index.html#beneficios">Benefícios</a>
+      <a href="index.html#como-funciona">Como funciona</a>
+      <a href="index.html#planos">Planos</a>
+      <a href="app.html">Plataforma</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="login" href="login.html">Entrar</a>
+      <a class="btn btn-lime" href="cadastro.html">Começar grátis
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html#beneficios">Benefícios</a>
+    <a href="index.html#como-funciona">Como funciona</a>
+    <a href="index.html#planos">Planos</a>
+    <a href="app.html">Plataforma</a>
+    <a href="login.html">Entrar</a>
+    <a class="btn btn-lime" href="cadastro.html">Começar grátis</a>
+  </div>
+</header>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Você está aqui">
+          <a href="index.html">Início</a><span>/</span><span aria-current="page">Status</span>
+        </nav>
+        <span class="eyebrow">Status dos sistemas</span>
+        <h1>Transparência, mesmo quando algo <span class="hl">falha</span>.</h1>
+        <p class="page-lede">Acompanhe a disponibilidade dos serviços da Nexa em tempo real. Incidentes são publicados aqui e comunicados aos clientes afetados.</p>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="status-banner reveal">
+          <div class="sb-left">
+            <span class="sb-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <div>
+              <strong>Todos os sistemas operacionais</strong>
+              <span>Nenhum incidente ativo no momento.</span>
+            </div>
+          </div>
+          <div class="sb-clock">Atualizado às <span data-status-clock>--:--:--</span></div>
+        </div>
+
+        <div class="status-list reveal" role="table" aria-label="Status dos serviços">
+          <div class="service-row head" role="row"><span>Serviço</span><span>Status</span><span>Uptime 30d</span><span>Latência</span></div>
+          <div class="service-row" role="row"><strong><span class="s-dot"></span> Painel web</strong><span>Operacional</span><span>99,99%</span><span>142 ms</span></div>
+          <div class="service-row" role="row"><strong><span class="s-dot"></span> API de agentes</strong><span>Operacional</span><span>99,98%</span><span>186 ms</span></div>
+          <div class="service-row" role="row"><strong><span class="s-dot"></span> Chat e aprovações</strong><span>Operacional</span><span>99,99%</span><span>98 ms</span></div>
+          <div class="service-row" role="row"><strong><span class="s-dot"></span> Integrações</strong><span>Operacional</span><span>99,97%</span><span>212 ms</span></div>
+          <div class="service-row" role="row"><strong><span class="s-dot"></span> Dashboard e dados</strong><span>Operacional</span><span>99,99%</span><span>124 ms</span></div>
+          <div class="service-row" role="row"><strong><span class="s-dot amber"></span> Envio de e-mails</strong><span>Degradado</span><span>99,94%</span><span>1,2 s</span></div>
+        </div>
+
+        <div class="incident-card reveal">
+          <span class="inc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 8v5M12 17h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M10.3 3.5 2.6 17a2 2 0 0 0 1.7 3h15.4a2 2 0 0 0 1.7-3L13.7 3.5a2 2 0 0 0-3.4 0Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span>
+          <div>
+            <strong>Monitorando: latência no envio de e-mails</strong>
+            <p>Alguns envios podem levar até 2 minutos a mais que o normal. Nenhuma mensagem foi perdida. Estamos acompanhando o provedor e atualizaremos às 18h.</p>
+          </div>
+        </div>
+
+        <div class="grid-4" style="margin-top:22px">
+          <div class="stat-card reveal"><strong>99,98%</strong><span>uptime agregado em 30 dias</span></div>
+          <div class="stat-card reveal"><strong>0</strong><span>incidentes críticos no trimestre</span></div>
+          <div class="stat-card reveal"><strong>24h</strong><span>para comunicar incidentes</span></div>
+          <div class="stat-card reveal"><strong>24/7</strong><span>monitoramento e plantão</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Histórico</span>
+          <h2>Últimos 30 dias.</h2>
+          <p>Publicamos atualizações durante e depois de cada incidente, mesmo os de baixo impacto.</p>
+        </div>
+        <div class="grid-2">
+          <article class="panel reveal">
+            <span class="eyebrow" style="margin-bottom:10px">Resolvido · 03 dez 2026</span>
+            <h3>Latência elevada na API de agentes</h3>
+            <p>Entre 14h02 e 14h26, algumas chamadas à API apresentaram latência acima do normal. A causa foi um pico de tráfego em uma região. Escalamos a capacidade e o serviço normalizou.</p>
+          </article>
+          <article class="panel reveal">
+            <span class="eyebrow" style="margin-bottom:10px">Resolvido · 21 nov 2026</span>
+            <h3>Reconexão de integrações</h3>
+            <p>Clientes com a integração do Google Drive precisaram reconectar a conta após uma rotação de credenciais do provedor. Nenhum dado foi exposto ou perdido.</p>
+          </article>
+          <article class="panel reveal">
+            <span class="eyebrow" style="margin-bottom:10px">Resolvido · 09 nov 2026</span>
+            <h3>Atraso em relatórios agendados</h3>
+            <p>Relatórios diários foram enviados com até 40 minutos de atraso. Reprocessamos a fila e todos os relatórios foram entregues no mesmo dia.</p>
+          </article>
+          <article class="panel reveal">
+            <span class="eyebrow" style="margin-bottom:10px">Resolvido · 28 out 2026</span>
+            <h3>Manutenção programada</h3>
+            <p>Janela de manutenção de 20 minutos para atualização do banco de dados. O painel ficou em modo leitura e os agentes continuaram operando normalmente.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section compact">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <h2>Quer receber alertas de status?</h2>
+            <p>Assine as notificações por e-mail ou conecte o status ao seu Slack. Clientes Ultra têm alertas proativos do gerente de sucesso.</p>
+          </div>
+          <a class="btn btn-lime" href="contato.html">Assinar alertas
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+  <div class="container">
+    <div class="footer-cta reveal">
+      <div>
+        <span class="eyebrow">Comece agora</span>
+        <h2>Sua próxima contratação pode ser uma IA.</h2>
+        <p class="footer-cta-sub">Crie sua conta em 2 minutos. Teste por 7 dias, sem cartão de crédito.</p>
+      </div>
+      <div class="footer-cta-actions">
+        <a class="btn btn-lime" href="cadastro.html">Começar grátis agora
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn btn-footer-ghost" href="contato.html">Falar com vendas</a>
+      </div>
+    </div>
+
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="logo" href="index.html" aria-label="Nexa — página inicial">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </span>
+          <span class="logo-word">nexa<span class="logo-dot">.</span></span>
+        </a>
+        <p>Inteligência artificial que trabalha de verdade. Agentes que assumem o operacional da sua empresa para o seu time cuidar do que importa.</p>
+        <form class="newsletter" data-form data-success="Inscrição confirmada. Você vai receber nossos próximos insights.">
+          <label class="sr-only" for="newsletterEmail">Seu e-mail de trabalho</label>
+          <input id="newsletterEmail" type="email" name="email" placeholder="Seu e-mail de trabalho" required>
+          <button class="btn btn-lime" type="submit">Assinar</button>
+          <p class="newsletter-note" data-form-success hidden></p>
+        </form>
+      </div>
+
+      <div class="footer-col">
+        <h4>Produto</h4>
+        <a href="index.html#beneficios">Benefícios</a>
+        <a href="index.html#como-funciona">Como funciona</a>
+        <a href="index.html#planos">Planos</a>
+        <a href="integracoes.html">Integrações</a>
+        <a href="app.html">Plataforma</a>
+      </div>
+      <div class="footer-col">
+        <h4>Empresa</h4>
+        <a href="sobre.html">Sobre a Nexa</a>
+        <a href="carreiras.html">Carreiras</a>
+        <a href="contato.html">Contato</a>
+        <a href="status.html">Status</a>
+      </div>
+      <div class="footer-col">
+        <h4>Recursos</h4>
+        <a href="ajuda.html">Central de ajuda</a>
+        <a href="seguranca.html">Segurança</a>
+        <a href="ajuda.html#primeiros-passos">Primeiros passos</a>
+        <a href="integracoes.html">Catálogo de apps</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="legal.html#privacidade">Privacidade</a>
+        <a href="legal.html#termos">Termos de uso</a>
+        <a href="seguranca.html#lgpd">LGPD</a>
+        <a href="legal.html#cookies">Cookies</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Nexa IA. Todos os direitos reservados.</span>
+      <a class="footer-status" href="status.html"><i></i> Todos os sistemas operacionais</a>
+      <span class="made"><i></i> Feito no Brasil</span>
+    </div>
+  </div>
+</footer>
+  <script src="site.js"></script>
+  
+</body>
+</html>
