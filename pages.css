@@ -28,7 +28,10 @@
   font-size:clamp(40px,5.4vw,66px);line-height:1.01;letter-spacing:-.05em;max-width:900px;
   margin:0 0 20px;
 }
-.page-hero h1 .hl{white-space:normal}
+.page-hero h1 .hl{
+  display:inline;white-space:normal;
+  -webkit-box-decoration-break:clone;box-decoration-break:clone;
+}
 .page-lede{font-size:17px;line-height:1.65;color:var(--ink-soft);max-width:660px}
 .page-hero .hero-actions{margin-top:28px}
 .page-hero .hero-micro{margin-top:18px}
