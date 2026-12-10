@@ -488,9 +488,9 @@ a.plan-badge:hover{background:#E1F1E5;color:var(--green-dark);transform:translat
 .hdr-menu-foot:hover{background:#F7FAF3}
 .hdr-menu-foot svg{width:13px;height:13px}
 .acc-head{display:flex;align-items:center;gap:11px;padding:10px 10px 12px;border-bottom:1px solid var(--line-soft);margin-bottom:5px}
-.avatar-static{cursor:default;border:0;box-shadow:none}
-.acc-head strong{display:block;font-size:12px;font-weight:600;line-height:1.3}
-.acc-head span{display:block;font-size:10px;color:var(--green);font-weight:600;margin-top:2px}
+.avatar-static{cursor:default;border:0;box-shadow:none;color:#fff;display:grid;place-items:center}
+.acc-head div strong{display:block;font-size:12px;font-weight:600;line-height:1.3}
+.acc-head div span{display:block;font-size:10px;color:var(--green);font-weight:600;margin-top:2px}
 .account-menu a{display:flex;align-items:center;gap:9px;padding:10px;border-radius:9px;font-size:11.5px;font-weight:500;color:var(--ink-soft);transition:.18s}
 .account-menu a:hover{background:#F7FAF3;color:var(--ink)}
 .account-menu a svg{width:15px;height:15px;color:var(--ink-mute);flex:none}
