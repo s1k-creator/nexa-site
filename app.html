@@ -1,0 +1,938 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nexa — Painel do Grupo Horizonte</title>
+  <meta name="description" content="Painel da Nexa: agentes de IA por setor, mini chat e dashboard de dados em tempo real.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23C9F66B'/%3E%3Cpath d='M16 8v16M8 16h16M10.3 10.3l11.4 11.4M21.7 10.3 10.3 21.7' stroke='%230E1B15' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html" aria-label="Nexa — voltar ao site">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </span>
+        <span class="logo-word">nexa<span class="logo-dot">.</span></span>
+      </a>
+
+      <div class="company">
+        <span class="company-badge" aria-hidden="true">GH</span>
+        <div>
+          <small>Workspace</small>
+          <strong>Grupo Horizonte</strong>
+        </div>
+      </div>
+
+      <nav class="app-tabs" aria-label="Navegação da plataforma">
+        <button type="button" data-view="panel" class="is-active" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="1.6" stroke="currentColor" stroke-width="1.7"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.6" stroke="currentColor" stroke-width="1.7"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.6" stroke="currentColor" stroke-width="1.7"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.6" stroke="currentColor" stroke-width="1.7"/></svg>
+          Painel
+        </button>
+        <button type="button" data-view="dashboard">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 3v18h18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M7 16v-4M12 16V8M17 16v-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          Dashboard &amp; Dados
+        </button>
+      </nav>
+
+      <div class="header-right">
+        <span class="plan-badge" id="planBadge">Plano Pro</span>
+        <button type="button" class="icon-btn" id="notifBtn" aria-label="Notificações">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M10 21h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          <span class="notif-dot" aria-hidden="true"></span>
+        </button>
+        <button type="button" class="avatar" id="avatarBtn" aria-label="Conta do Grupo Horizonte">GH</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main">
+
+    <!-- ================= VIEW: PAINEL ================= -->
+    <section class="view is-active" id="view-panel" aria-labelledby="panelTitle">
+      <div class="view-head">
+        <div>
+          <span class="eyebrow-app">Painel · Grupo Horizonte</span>
+          <h1 id="panelTitle">Bom dia, Horizonte <span aria-hidden="true">👋</span></h1>
+          <p class="sub">
+            <span id="todayLabel">Quarta-feira, 9 de dezembro</span>
+            <span class="sub-sep">·</span>
+            <span class="live-inline"><i></i> 3 agentes ativos</span>
+            <span class="sub-sep">·</span>
+            <span id="syncStatus">sincronizado há 2 min</span>
+          </p>
+        </div>
+        <div class="head-actions">
+          <button type="button" class="btn-app btn-ghost-app" id="syncBtn">
+            <svg class="sync-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14-5L4 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 4v4h4M4 13a8 8 0 0 0 14 5l2-2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 20v-4h-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span id="syncLabel">Sincronizar</span>
+          </button>
+          <button type="button" class="btn-app btn-dark-app" id="newAgentBtn">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+            Novo agente
+          </button>
+        </div>
+      </div>
+
+      <div class="section-row">
+        <div class="section-title">Seus setores <span class="count">3 agentes</span></div>
+        <span class="section-note">12 processos sendo otimizados agora</span>
+      </div>
+
+      <div class="sector-grid">
+        <!-- FINANCEIRO -->
+        <article class="sector-card" style="--sc:#14684A">
+          <div class="sc-top">
+            <span class="sc-icon sc-fin" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="5" width="20" height="14" rx="2.5" stroke="currentColor" stroke-width="1.7"/><path d="M2 10h20" stroke="currentColor" stroke-width="1.7"/><path d="M6 15h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </span>
+            <span class="status"><i></i> Ativo</span>
+          </div>
+          <h3>Financeiro</h3>
+          <p class="sc-meta">Agente financeiro · conciliação e cobranças</p>
+          <p class="sc-desc">Conciliação bancária, cobranças e relatórios rodando sem toque manual.</p>
+          <div class="sc-metrics">
+            <div><strong>128</strong><span>tarefas hoje</span></div>
+            <div><strong>94%</strong><span>eficiência</span></div>
+          </div>
+          <div class="spark" aria-hidden="true">
+            <i style="--h:42%"></i><i style="--h:58%"></i><i style="--h:48%"></i><i style="--h:72%"></i><i style="--h:62%"></i><i style="--h:84%"></i><i style="--h:76%"></i><i style="--h:100%"></i>
+          </div>
+          <div class="sc-foot">
+            <span>Última ação: há 2 min</span>
+            <button type="button" class="sc-link" data-open-sector="Financeiro">Abrir setor
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- ATENDIMENTO -->
+        <article class="sector-card" style="--sc:#3E7CA6">
+          <div class="sc-top">
+            <span class="sc-icon sc-atend" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 13v-1.5a8 8 0 0 1 16 0V13" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><rect x="2.5" y="12" width="4.5" height="7.5" rx="2.2" stroke="currentColor" stroke-width="1.7"/><rect x="17" y="12" width="4.5" height="7.5" rx="2.2" stroke="currentColor" stroke-width="1.7"/><path d="M19.5 19.5a3.5 3.5 0 0 1-3.5 2h-1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </span>
+            <span class="status"><i></i> Ativo</span>
+          </div>
+          <h3>Atendimento</h3>
+          <p class="sc-meta">Agente de atendimento · WhatsApp e e-mail</p>
+          <p class="sc-desc">Respostas em segundos, no tom da marca, 24 horas por dia.</p>
+          <div class="sc-metrics">
+            <div><strong>342</strong><span>conversas hoje</span></div>
+            <div><strong>98%</strong><span>SLA cumprido</span></div>
+          </div>
+          <div class="spark" aria-hidden="true">
+            <i style="--h:52%"></i><i style="--h:68%"></i><i style="--h:61%"></i><i style="--h:79%"></i><i style="--h:71%"></i><i style="--h:88%"></i><i style="--h:82%"></i><i style="--h:100%"></i>
+          </div>
+          <div class="sc-foot">
+            <span>Última ação: há 5 min</span>
+            <button type="button" class="sc-link" data-open-sector="Atendimento">Abrir setor
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- MARKETING -->
+        <article class="sector-card" style="--sc:#C98A2E">
+          <div class="sc-top">
+            <span class="sc-icon sc-mkt" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M11 5 5.5 9H3v6h2.5L11 19V5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M15 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </span>
+            <span class="status"><i></i> Ativo</span>
+          </div>
+          <h3>Marketing</h3>
+          <p class="sc-meta">Agente de marketing · campanhas e anúncios</p>
+          <p class="sc-desc">Campanhas, variações de anúncio e testes rodando em paralelo.</p>
+          <div class="sc-metrics">
+            <div><strong>12</strong><span>campanhas ativas</span></div>
+            <div><strong>3,1x</strong><span>ROAS médio</span></div>
+          </div>
+          <div class="spark" aria-hidden="true">
+            <i style="--h:38%"></i><i style="--h:52%"></i><i style="--h:46%"></i><i style="--h:66%"></i><i style="--h:58%"></i><i style="--h:78%"></i><i style="--h:72%"></i><i style="--h:100%"></i>
+          </div>
+          <div class="sc-foot">
+            <span>Última ação: há 12 min</span>
+            <button type="button" class="sc-link" data-open-sector="Marketing">Abrir setor
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <div class="work-grid">
+        <!-- CHAT -->
+        <section class="card chat-card" aria-labelledby="chatTitle">
+          <header class="card-head">
+            <div class="chat-id">
+              <span class="ai-avatar" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+              </span>
+              <div>
+                <h2 id="chatTitle">Nexa Chat</h2>
+                <p><i></i> Online · pronta para ajudar</p>
+              </div>
+            </div>
+            <span class="mini-pill">Mini chat</span>
+          </header>
+
+          <div class="chat-body" id="chatBody" aria-live="polite">
+            <div class="msg msg-ai">
+              <div class="bubble">Bom dia! Sou a Nexa do Grupo Horizonte. Posso resumir o dia, analisar um setor ou criar uma automação. Por onde começamos?</div>
+              <time>agora</time>
+            </div>
+            <div class="msg msg-ai">
+              <div class="bubble">
+                <span class="bubble-kicker">Seu dia em números</span>
+                <div class="bubble-stats">
+                  <span><strong>482</strong> tarefas</span>
+                  <span><strong>36h</strong> economizadas</span>
+                  <span><strong>0</strong> pendências</span>
+                </div>
+              </div>
+              <time>agora</time>
+            </div>
+          </div>
+
+          <div class="chat-suggest" id="chatSuggest">
+            <button type="button">Resumo do dia</button>
+            <button type="button">Reduzir custos no financeiro</button>
+            <button type="button">Criar campanha de marketing</button>
+          </div>
+
+          <form class="chat-form" id="chatForm">
+            <input type="text" id="chatInput" placeholder="Pergunte ou peça algo à Nexa..." autocomplete="off" aria-label="Mensagem para a Nexa">
+            <button type="submit" class="send-btn" aria-label="Enviar mensagem">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </form>
+        </section>
+
+        <!-- VISÃO GERAL -->
+        <aside class="card overview-card" aria-labelledby="overviewTitle">
+          <header class="card-head">
+            <h2 class="card-title" id="overviewTitle">Visão geral</h2>
+            <span class="mini-pill">Hoje</span>
+          </header>
+          <div class="overview-body">
+            <div class="ov-kpis">
+              <div class="ov-kpi"><span>Tarefas automatizadas</span><div class="v"><strong>482</strong><em>+12%</em></div></div>
+              <div class="ov-kpi"><span>Horas economizadas</span><div class="v"><strong>36h</strong><em>+8%</em></div></div>
+              <div class="ov-kpi"><span>Custo por tarefa</span><div class="v"><strong>R$ 0,42</strong><em>−18%</em></div></div>
+            </div>
+
+            <div class="ov-chart" aria-hidden="true">
+              <span class="bar" style="--h:28%"></span>
+              <span class="bar" style="--h:42%"></span>
+              <span class="bar" style="--h:36%"></span>
+              <span class="bar" style="--h:55%"></span>
+              <span class="bar" style="--h:48%"></span>
+              <span class="bar" style="--h:64%"></span>
+              <span class="bar" style="--h:58%"></span>
+              <span class="bar" style="--h:78%"></span>
+              <span class="bar" style="--h:70%"></span>
+              <span class="bar" style="--h:88%"></span>
+              <span class="bar" style="--h:82%"></span>
+              <span class="bar hot" style="--h:100%"></span>
+            </div>
+            <div class="ov-axis" aria-hidden="true"><span>08h</span><span>12h</span><span>16h</span><span>20h</span></div>
+
+            <button type="button" class="btn-app btn-dark-app" id="openDashboard">
+              Abrir Dashboard &amp; Dados
+              <svg class="arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <p class="ov-note">Métricas consolidadas dos 3 setores.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= VIEW: DASHBOARD ================= -->
+    <section class="view" id="view-dashboard" aria-labelledby="dashTitle">
+      <div class="view-head">
+        <div>
+          <span class="eyebrow-app">Dashboard &amp; Dados</span>
+          <h1 id="dashTitle">Performance dos agentes</h1>
+          <p class="sub">
+            <span class="live-inline"><i></i> Dados em tempo real</span>
+            <span class="sub-sep">·</span>
+            <span>Grupo Horizonte</span>
+          </p>
+        </div>
+        <div class="head-actions">
+          <div class="range-tabs" role="group" aria-label="Período do dashboard">
+            <button type="button" data-range="today" class="is-active">Hoje</button>
+            <button type="button" data-range="7d">7 dias</button>
+            <button type="button" data-range="30d">30 dias</button>
+          </div>
+          <button type="button" class="btn-app btn-ghost-app" id="exportBtn">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            Exportar CSV
+          </button>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <article class="kpi-card">
+          <div class="kpi-top">
+            <span class="kpi-label">Tarefas automatizadas</span>
+            <span class="kpi-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span>
+          </div>
+          <div class="kpi-value"><span data-kpi="tasks">482</span></div>
+          <div class="kpi-foot"><span class="delta-app" data-delta="tasks">+12%</span><span>vs. período anterior</span></div>
+        </article>
+
+        <article class="kpi-card">
+          <div class="kpi-top">
+            <span class="kpi-label">Horas economizadas</span>
+            <span class="kpi-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+          <div class="kpi-value"><span data-kpi="hours">36</span><small>h</small></div>
+          <div class="kpi-foot"><span class="delta-app" data-delta="hours">+8%</span><span>vs. período anterior</span></div>
+        </article>
+
+        <article class="kpi-card">
+          <div class="kpi-top">
+            <span class="kpi-label">Custo por tarefa</span>
+            <span class="kpi-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M9 9.5h6M9 12h6M12 9.5V17m-2.5-2.2c.5.8 1.4 1.2 2.5 1.2 1.5 0 2.4-.7 2.4-1.8 0-2.6-5-1.2-5-3.7 0-1 .9-1.7 2.3-1.7 1 0 1.8.4 2.3 1.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+          </div>
+          <div class="kpi-value"><small>R$</small><span data-kpi="cost" style="margin-left:4px">0,42</span></div>
+          <div class="kpi-foot"><span class="delta-app" data-delta="cost">−18%</span><span>vs. período anterior</span></div>
+        </article>
+
+        <article class="kpi-card">
+          <div class="kpi-top">
+            <span class="kpi-label">Taxa de sucesso</span>
+            <span class="kpi-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/></svg></span>
+          </div>
+          <div class="kpi-value"><span data-kpi="rate">98,2</span><small>%</small></div>
+          <div class="kpi-foot"><span class="delta-app" data-delta="rate">+1,4pp</span><span>vs. período anterior</span></div>
+        </article>
+      </div>
+
+      <div class="dash-grid">
+        <section class="card chart-card" aria-labelledby="chartTitle">
+          <div class="chart-head">
+            <div>
+              <h2 id="chartTitle">Tarefas automatizadas</h2>
+              <p id="chartSubtitle">Hoje · 482 tarefas</p>
+            </div>
+            <span class="chart-legend"><i></i> Volume por período</span>
+          </div>
+          <div class="chart-body">
+            <svg class="area-chart" id="areaChart" viewBox="0 0 760 270" role="img" aria-label="Gráfico de tarefas automatizadas ao longo do tempo">
+              <defs>
+                <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#14684A" stop-opacity=".22"/>
+                  <stop offset="100%" stop-color="#14684A" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <g class="grid" id="chartGrid"></g>
+              <path id="areaFill" fill="url(#areaGrad)"></path>
+              <path id="areaLine" fill="none" stroke="#14684A" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"></path>
+              <g id="chartDots"></g>
+              <g class="chart-labels" id="chartLabels"></g>
+            </svg>
+          </div>
+        </section>
+
+        <section class="card donut-card" aria-labelledby="donutTitle">
+          <div class="chart-head">
+            <div>
+              <h2 id="donutTitle">Distribuição por setor</h2>
+              <p>Participação nas tarefas</p>
+            </div>
+          </div>
+          <div class="donut-body">
+            <div class="donut" id="donut" role="img" aria-label="Distribuição das tarefas por setor">
+              <div class="donut-center">
+                <strong id="donutTotal">482</strong>
+                <span>tarefas</span>
+              </div>
+            </div>
+            <ul class="donut-legend" id="donutLegend">
+              <li><i style="background:#14684A"></i>Financeiro <strong data-donut="0">64%</strong></li>
+              <li><i style="background:#3E7CA6"></i>Atendimento <strong data-donut="1">22%</strong></li>
+              <li><i style="background:#C98A2E"></i>Marketing <strong data-donut="2">14%</strong></li>
+            </ul>
+          </div>
+        </section>
+      </div>
+
+      <section class="card table-card" aria-labelledby="activityTitle">
+        <header class="card-head">
+          <div>
+            <h2 class="card-title" id="activityTitle">Atividades recentes</h2>
+            <p class="card-subtitle">O que os agentes executaram agora há pouco</p>
+          </div>
+          <span class="mini-pill" id="activityCount">8 ações</span>
+        </header>
+        <div class="table-controls" id="tableFilters">
+          <button type="button" class="filter-chip is-active" data-filter="Todos">Todos</button>
+          <button type="button" class="filter-chip" data-filter="Financeiro">Financeiro</button>
+          <button type="button" class="filter-chip" data-filter="Atendimento">Atendimento</button>
+          <button type="button" class="filter-chip" data-filter="Marketing">Marketing</button>
+        </div>
+        <div class="table-wrap">
+          <table id="activityTable">
+            <thead>
+              <tr><th>Agente</th><th>Ação</th><th>Setor</th><th>Impacto</th><th>Quando</th></tr>
+            </thead>
+            <tbody id="activityBody"></tbody>
+          </table>
+        </div>
+        <div class="table-empty" id="tableEmpty" hidden>Nenhuma atividade para este setor.</div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <span>Dados de demonstração · Nexa IA © 2026</span>
+    <span>
+      <a href="index.html">Voltar ao site</a><span class="dot-sep">·</span><a href="#" id="helpLink">Falar com a Nexa</a>
+    </span>
+  </footer>
+
+  <!-- Modal: novo agente -->
+  <div class="modal" id="agentModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="agentModalTitle">
+      <div class="modal-head">
+        <div>
+          <span class="eyebrow-app">Novo agente</span>
+          <h2 id="agentModalTitle">Contrate mais um funcionário de IA</h2>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Fechar">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <p class="modal-sub">Descreva o que ele deve resolver. A Nexa cria, treina e coloca o agente para trabalhar no setor escolhido.</p>
+      <form id="agentForm">
+        <div class="field">
+          <label for="agentName">Nome do agente</label>
+          <input id="agentName" name="name" type="text" placeholder="Ex.: Agente de Cobrança" required>
+        </div>
+        <div class="field">
+          <label for="agentSector">Setor</label>
+          <select id="agentSector" name="sector" required>
+            <option value="Financeiro">Financeiro</option>
+            <option value="Atendimento">Atendimento</option>
+            <option value="Marketing">Marketing</option>
+            <option value="Vendas">Vendas</option>
+            <option value="RH">RH</option>
+            <option value="Operações">Operações</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="agentTask">O que ele deve fazer?</label>
+          <textarea id="agentTask" name="task" rows="3" placeholder="Ex.: Enviar lembretes de cobrança e negociar prazos com clientes." required></textarea>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn-app btn-ghost-app" data-close-modal>Cancelar</button>
+          <button type="submit" class="btn-app btn-dark-app">Criar agente</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span id="toastText"></span>
+  </div>
+
+  <script>
+  (() => {
+    'use strict';
+
+    const $ = (sel, root = document) => root.querySelector(sel);
+    const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+    const fmtNumber = n => Math.round(n).toLocaleString('pt-BR');
+
+    /* ---------- Navegação entre views ---------- */
+    const viewNames = ['panel', 'dashboard'];
+    const tabButtons = $$('.app-tabs button');
+
+    function updateHash(viewName) {
+      const hash = viewName === 'dashboard' ? '#dashboard' : '#painel';
+      history.replaceState(null, '', location.pathname + location.search + hash);
+    }
+
+    function showView(viewName, { scroll = true, keepHash = false } = {}) {
+      if (!viewNames.includes(viewName)) viewName = 'panel';
+      $$('.view').forEach(v => v.classList.toggle('is-active', v.id === 'view-' + viewName));
+      tabButtons.forEach(btn => {
+        const active = btn.dataset.view === viewName;
+        btn.classList.toggle('is-active', active);
+        if (active) btn.setAttribute('aria-current', 'page');
+        else btn.removeAttribute('aria-current');
+      });
+      if (!keepHash) updateHash(viewName);
+      if (scroll) window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (viewName === 'dashboard') renderRange(currentRange, { animate: false });
+      document.title = viewName === 'dashboard'
+        ? 'Dashboard — Nexa · Grupo Horizonte'
+        : 'Painel — Nexa · Grupo Horizonte';
+    }
+    tabButtons.forEach(btn => btn.addEventListener('click', () => showView(btn.dataset.view)));
+
+    /* ---------- Data e plano ---------- */
+    const todayEl = $('#todayLabel');
+    if (todayEl) {
+      const dateText = new Date().toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' });
+      todayEl.textContent = dateText.charAt(0).toUpperCase() + dateText.slice(1);
+    }
+    const planParam = new URLSearchParams(location.search).get('plano');
+    const planNames = { basico: 'Plano Básico', pro: 'Plano Pro', ultra: 'Plano Ultra' };
+    $('#planBadge').textContent = planNames[planParam] || 'Plano Pro';
+
+    /* ---------- Dados dos períodos ---------- */
+    const ranges = {
+      today: {
+        label: 'Hoje', tasks: 482, hours: 36, cost: 0.42, rate: 98.2,
+        deltas: { tasks: '+12%', hours: '+8%', cost: '−18%', rate: '+1,4pp' },
+        series: [18, 26, 23, 31, 28, 37, 34, 43, 40, 49, 46, 55],
+        labels: ['8h', '9h', '10h', '11h', '12h', '13h', '14h', '15h', '16h', '17h', '18h', '19h'],
+        donut: [64, 22, 14]
+      },
+      '7d': {
+        label: 'Últimos 7 dias', tasks: 3128, hours: 214, cost: 0.39, rate: 97.8,
+        deltas: { tasks: '+9%', hours: '+11%', cost: '−9%', rate: '+0,8pp' },
+        series: [320, 410, 380, 520, 470, 610, 418],
+        labels: ['Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb', 'Dom'],
+        donut: [58, 27, 15]
+      },
+      '30d': {
+        label: 'Últimos 30 dias', tasks: 12840, hours: 892, cost: 0.37, rate: 97.4,
+        deltas: { tasks: '+21%', hours: '+24%', cost: '−14%', rate: '+0,6pp' },
+        series: [280, 330, 300, 410, 380, 460, 430, 520, 490, 560, 530, 610, 580, 660, 700],
+        labels: ['1', '3', '5', '7', '9', '11', '13', '15', '17', '19', '21', '23', '25', '27', '29'],
+        donut: [55, 30, 15]
+      }
+    };
+    let currentRange = 'today';
+
+    /* ---------- KPIs ---------- */
+    const kpiFormatters = {
+      tasks: n => fmtNumber(n),
+      hours: n => fmtNumber(n),
+      cost: n => n.toFixed(2).replace('.', ','),
+      rate: n => n.toFixed(1).replace('.', ',')
+    };
+
+    function renderKpis(data, animate) {
+      const values = { tasks: data.tasks, hours: data.hours, cost: data.cost, rate: data.rate };
+      Object.entries(values).forEach(([key, target]) => {
+        const el = $(`[data-kpi="${key}"]`);
+        if (!el) return;
+        const fmt = kpiFormatters[key];
+        const from = Number(el.dataset.value ?? target);
+        if (!animate) {
+          el.textContent = fmt(target);
+          el.dataset.value = String(target);
+          return;
+        }
+        const start = performance.now();
+        const duration = 520;
+        const tick = now => {
+          const p = Math.min(1, (now - start) / duration);
+          const eased = 1 - Math.pow(1 - p, 3);
+          el.textContent = fmt(from + (target - from) * eased);
+          if (p < 1) requestAnimationFrame(tick);
+          else el.dataset.value = String(target);
+        };
+        requestAnimationFrame(tick);
+      });
+      $$('[data-delta]').forEach(el => {
+        const key = el.dataset.delta;
+        if (data.deltas[key]) el.textContent = data.deltas[key];
+      });
+    }
+
+    /* ---------- Gráfico de área ---------- */
+    const SVG_NS = 'http://www.w3.org/2000/svg';
+
+    function smoothPath(points) {
+      let d = `M ${points[0].x.toFixed(1)} ${points[0].y.toFixed(1)}`;
+      for (let i = 0; i < points.length - 1; i++) {
+        const p0 = points[i - 1] || points[i];
+        const p1 = points[i];
+        const p2 = points[i + 1];
+        const p3 = points[i + 2] || p2;
+        const cp1x = p1.x + (p2.x - p0.x) / 6;
+        const cp1y = p1.y + (p2.y - p0.y) / 6;
+        const cp2x = p2.x - (p3.x - p1.x) / 6;
+        const cp2y = p2.y - (p3.y - p1.y) / 6;
+        d += ` C ${cp1x.toFixed(1)} ${cp1y.toFixed(1)}, ${cp2x.toFixed(1)} ${cp2y.toFixed(1)}, ${p2.x.toFixed(1)} ${p2.y.toFixed(1)}`;
+      }
+      return d;
+    }
+
+    function renderChart(data) {
+      const W = 760, H = 270, padX = 30, padTop = 22, padBottom = 36;
+      const innerW = W - padX * 2;
+      const innerH = H - padTop - padBottom;
+      const max = Math.max(...data.series) * 1.12;
+      const points = data.series.map((v, i) => ({
+        x: padX + innerW * (i / (data.series.length - 1)),
+        y: padTop + innerH - (v / max) * innerH
+      }));
+
+      const grid = $('#chartGrid');
+      grid.innerHTML = '';
+      for (let i = 0; i <= 4; i++) {
+        const y = padTop + innerH * (i / 4);
+        const line = document.createElementNS(SVG_NS, 'line');
+        line.setAttribute('x1', padX);
+        line.setAttribute('x2', W - padX);
+        line.setAttribute('y1', y);
+        line.setAttribute('y2', y);
+        grid.appendChild(line);
+      }
+
+      const linePath = smoothPath(points);
+      $('#areaLine').setAttribute('d', linePath);
+      const baseY = padTop + innerH;
+      const first = points[0];
+      const last = points[points.length - 1];
+      $('#areaFill').setAttribute('d', `${linePath} L ${last.x.toFixed(1)} ${baseY} L ${first.x.toFixed(1)} ${baseY} Z`);
+
+      const dots = $('#chartDots');
+      dots.innerHTML = '';
+      points.forEach((p, i) => {
+        const isLast = i === points.length - 1;
+        if (!isLast && i !== 0 && i % 2 !== 0) return;
+        const circle = document.createElementNS(SVG_NS, 'circle');
+        circle.setAttribute('cx', p.x);
+        circle.setAttribute('cy', p.y);
+        circle.setAttribute('r', isLast ? 4.2 : 2.3);
+        circle.setAttribute('fill', isLast ? '#14684A' : '#fff');
+        circle.setAttribute('stroke', '#14684A');
+        circle.setAttribute('stroke-width', isLast ? 2 : 1.4);
+        if (isLast) circle.classList.add('last-dot');
+        dots.appendChild(circle);
+      });
+
+      const labels = $('#chartLabels');
+      labels.innerHTML = '';
+      const step = data.labels.length > 8 ? 2 : 1;
+      data.labels.forEach((label, i) => {
+        if (i % step !== 0 && i !== data.labels.length - 1) return;
+        const text = document.createElementNS(SVG_NS, 'text');
+        text.setAttribute('x', points[i].x);
+        text.setAttribute('y', H - 10);
+        text.setAttribute('text-anchor', i === 0 ? 'start' : (i === data.labels.length - 1 ? 'end' : 'middle'));
+        text.textContent = label;
+        labels.appendChild(text);
+      });
+
+      $('#chartSubtitle').textContent = `${data.label} · ${fmtNumber(data.tasks)} tarefas`;
+      $('#areaChart').setAttribute('aria-label', `Tarefas automatizadas — ${data.label}: ${fmtNumber(data.tasks)} tarefas`);
+    }
+
+    /* ---------- Donut ---------- */
+    function renderDonut(data) {
+      const [fin, atend, mkt] = data.donut;
+      const donut = $('#donut');
+      donut.style.background = `conic-gradient(#14684A 0 ${fin}%, #3E7CA6 ${fin}% ${fin + atend}%, #C98A2E ${fin + atend}% 100%)`;
+      donut.setAttribute('aria-label', `Distribuição: Financeiro ${fin}%, Atendimento ${atend}%, Marketing ${mkt}%`);
+      $('#donutTotal').textContent = fmtNumber(data.tasks);
+      $$('[data-donut]').forEach(el => {
+        const i = Number(el.dataset.donut);
+        el.textContent = data.donut[i] + '%';
+      });
+    }
+
+    function renderRange(key, { animate = true } = {}) {
+      const data = ranges[key];
+      if (!data) return;
+      currentRange = key;
+      $$('.range-tabs button').forEach(btn => btn.classList.toggle('is-active', btn.dataset.range === key));
+      renderKpis(data, animate);
+      renderChart(data);
+      renderDonut(data);
+    }
+
+    $$('.range-tabs button').forEach(btn => {
+      btn.addEventListener('click', () => renderRange(btn.dataset.range, { animate: true }));
+    });
+
+    /* ---------- Atividades ---------- */
+    const activities = [
+      { agent: 'Nexa Financeiro', action: 'Conciliou 42 lançamentos bancários', sector: 'Financeiro', impact: '+R$ 3.120', time: 'há 2 min' },
+      { agent: 'Nexa Atendimento', action: 'Respondeu 18 conversas no WhatsApp', sector: 'Atendimento', impact: 'SLA 100%', time: 'há 5 min' },
+      { agent: 'Nexa Marketing', action: 'Otimizou campanha de e-mail', sector: 'Marketing', impact: '+31% abertura', time: 'há 12 min' },
+      { agent: 'Nexa Financeiro', action: 'Emitiu 12 notas fiscais', sector: 'Financeiro', impact: '−2h de trabalho', time: 'há 26 min' },
+      { agent: 'Nexa Atendimento', action: 'Resolveu 7 tickets de segunda linha', sector: 'Atendimento', impact: 'CSAT 4,9', time: 'há 38 min' },
+      { agent: 'Nexa Marketing', action: 'Gerou 24 variações de anúncio', sector: 'Marketing', impact: '3,1x ROAS', time: 'há 51 min' },
+      { agent: 'Nexa Financeiro', action: 'Alertou 3 cobranças vencendo', sector: 'Financeiro', impact: 'R$ 8.400 protegidos', time: 'há 1 h' },
+      { agent: 'Nexa Atendimento', action: 'Atualizou a base de conhecimento', sector: 'Atendimento', impact: '+12 artigos', time: 'há 1 h' }
+    ];
+    const sectorColors = { Financeiro: '#14684A', Atendimento: '#3E7CA6', Marketing: '#C98A2E' };
+    let currentFilter = 'Todos';
+
+    const activityBody = $('#activityBody');
+    const activityCount = $('#activityCount');
+    const tableEl = $('#activityTable');
+    const tableEmpty = $('#tableEmpty');
+
+    function filteredActivities() {
+      return currentFilter === 'Todos' ? activities : activities.filter(a => a.sector === currentFilter);
+    }
+
+    function renderActivities(name = currentFilter) {
+      currentFilter = name;
+      const list = filteredActivities();
+      activityBody.innerHTML = list.map(a => `
+        <tr>
+          <td>
+            <span class="agent-cell">
+              <span class="agent-dot" style="background:${sectorColors[a.sector] || '#14684A'}"></span>
+              ${a.agent}
+            </span>
+          </td>
+          <td>${a.action}</td>
+          <td><span class="sector-tag">${a.sector}</span></td>
+          <td><span class="impact">${a.impact}</span></td>
+          <td class="when">${a.time}</td>
+        </tr>
+      `).join('');
+      activityCount.textContent = `${list.length} ${list.length === 1 ? 'ação' : 'ações'}`;
+      tableEl.hidden = list.length === 0;
+      tableEmpty.hidden = list.length > 0;
+    }
+
+    $$('.filter-chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        $$('.filter-chip').forEach(b => b.classList.toggle('is-active', b === btn));
+        renderActivities(btn.dataset.filter);
+      });
+    });
+
+    function applyFilter(name) {
+      $$('.filter-chip').forEach(b => b.classList.toggle('is-active', b.dataset.filter === name));
+      renderActivities(name);
+    }
+
+    $$('[data-open-sector]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        applyFilter(btn.dataset.openSector);
+        showView('dashboard', { scroll: false });
+        setTimeout(() => {
+          $('.table-card').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 120);
+      });
+    });
+
+    $('#openDashboard').addEventListener('click', () => showView('dashboard'));
+
+    /* ---------- Exportar CSV ---------- */
+    $('#exportBtn').addEventListener('click', () => {
+      const list = filteredActivities();
+      const rows = [['Agente', 'Ação', 'Setor', 'Impacto', 'Quando']];
+      list.forEach(a => rows.push([a.agent, a.action, a.sector, a.impact, a.time]));
+      const csv = '\uFEFF' + rows
+        .map(row => row.map(cell => `"${String(cell).replace(/"/g, '""')}"`).join(';'))
+        .join('\r\n');
+      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = `nexa-atividades-${currentRange}.csv`;
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      URL.revokeObjectURL(url);
+      showToast('CSV exportado com as atividades do período.');
+    });
+
+    /* ---------- Mini chat ---------- */
+    const chatBody = $('#chatBody');
+    const chatForm = $('#chatForm');
+    const chatInput = $('#chatInput');
+
+    const replyBank = [
+      {
+        keys: ['resumo', 'dia', 'hoje'],
+        text: 'Resumo de hoje: 482 tarefas concluídas, 36 horas economizadas e nenhuma pendência crítica. Financeiro fez 128 tarefas, Atendimento respondeu 342 conversas e Marketing otimizou 12 campanhas. Quer que eu detalhe algum setor?'
+      },
+      {
+        keys: ['custo', 'financeiro', 'econom', 'cobran'],
+        text: 'Analisei o financeiro e encontrei 3 oportunidades rápidas: renegociar 2 fornecedores, antecipar 12 cobranças e automatizar a conciliação diária. Isso pode reduzir o custo por tarefa em até 18%. Posso criar a automação agora?'
+      },
+      {
+        keys: ['campanha', 'marketing', 'anúncio', 'anuncio', 'email', 'e-mail'],
+        text: 'Sugiro uma campanha de reativação para os 1.240 clientes sem compra nos últimos 90 dias. Com três variações de assunto e teste A/B, a projeção é de +31% de abertura. Quer que eu monte o rascunho?'
+      },
+      {
+        keys: ['agente', 'contratar', 'novo', 'time'],
+        text: 'Seu workspace tem 3 setores ativos e o plano Pro permite até 5 agentes. Você pode criar um agente de cobrança no Financeiro ou um de retenção no Atendimento. Clique em “Novo agente” para começar.'
+      },
+      {
+        keys: ['relatório', 'relatorio', 'export', 'csv', 'dados'],
+        text: 'Posso exportar as atividades do período em CSV pelo botão “Exportar CSV” no Dashboard. Também preparo um resumo executivo em texto, se preferir.'
+      },
+      {
+        keys: ['oi', 'olá', 'ola', 'bom dia', 'boa tarde', 'boa noite'],
+        text: 'Oi! Estou conectada aos 3 setores do Grupo Horizonte. Posso resumir o dia, apontar gargalos ou criar uma automação. O que você quer resolver primeiro?'
+      }
+    ];
+
+    function getReply(text) {
+      const normalized = text.toLowerCase();
+      const found = replyBank.find(item => item.keys.some(key => normalized.includes(key)));
+      return found
+        ? found.text
+        : 'Entendi. Posso transformar isso em uma automação para os seus agentes ou trazer os dados do setor relacionado. Quer que eu prepare um plano de ação?';
+    }
+
+    function scrollChat() {
+      chatBody.scrollTop = chatBody.scrollHeight;
+    }
+
+    function addMessage(text, who) {
+      const msg = document.createElement('div');
+      msg.className = `msg msg-${who}`;
+      const bubble = document.createElement('div');
+      bubble.className = 'bubble';
+      bubble.textContent = text;
+      const time = document.createElement('time');
+      time.textContent = 'agora';
+      msg.append(bubble, time);
+      chatBody.appendChild(msg);
+      scrollChat();
+    }
+
+    function showTyping() {
+      const wrap = document.createElement('div');
+      wrap.className = 'msg msg-ai typing';
+      const bubble = document.createElement('div');
+      bubble.className = 'bubble';
+      bubble.innerHTML = '<i></i><i></i><i></i>';
+      wrap.appendChild(bubble);
+      chatBody.appendChild(wrap);
+      scrollChat();
+    }
+
+    function sendChat(text) {
+      const clean = String(text || '').trim();
+      if (!clean) return;
+      addMessage(clean, 'user');
+      chatInput.value = '';
+      showTyping();
+      const delay = 750 + Math.random() * 550;
+      setTimeout(() => {
+        const typing = chatBody.querySelector('.typing');
+        if (typing) typing.remove();
+        addMessage(getReply(clean), 'ai');
+      }, delay);
+    }
+
+    chatForm.addEventListener('submit', event => {
+      event.preventDefault();
+      sendChat(chatInput.value);
+    });
+
+    $$('#chatSuggest button').forEach(btn => {
+      btn.addEventListener('click', () => sendChat(btn.textContent));
+    });
+
+    /* ---------- Sincronizar ---------- */
+    const syncBtn = $('#syncBtn');
+    syncBtn.addEventListener('click', () => {
+      if (syncBtn.classList.contains('syncing')) return;
+      syncBtn.classList.add('syncing');
+      const label = $('#syncLabel');
+      label.textContent = 'Sincronizando...';
+      setTimeout(() => {
+        syncBtn.classList.remove('syncing');
+        label.textContent = 'Sincronizar';
+        $('#syncStatus').textContent = 'sincronizado agora';
+        showToast('Dados sincronizados com os 3 setores.');
+      }, 1100);
+    });
+
+    /* ---------- Modal novo agente ---------- */
+    const agentModal = $('#agentModal');
+    const agentForm = $('#agentForm');
+    let lastFocused = null;
+
+    function openModal() {
+      lastFocused = document.activeElement;
+      agentModal.classList.add('is-open');
+      agentModal.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('modal-open');
+      setTimeout(() => $('#agentName').focus(), 80);
+    }
+
+    function closeModal() {
+      if (!agentModal.classList.contains('is-open')) return;
+      agentModal.classList.remove('is-open');
+      agentModal.setAttribute('aria-hidden', 'true');
+      document.body.classList.remove('modal-open');
+      if (lastFocused) lastFocused.focus();
+    }
+
+    $('#newAgentBtn').addEventListener('click', openModal);
+    $$('[data-close-modal]').forEach(el => el.addEventListener('click', closeModal));
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape') closeModal();
+    });
+
+    agentForm.addEventListener('submit', event => {
+      event.preventDefault();
+      const data = new FormData(agentForm);
+      const name = String(data.get('name') || '').trim();
+      const sector = data.get('sector');
+      closeModal();
+      agentForm.reset();
+      showToast(`Agente "${name}" criado no setor ${sector}. Treinamento iniciado.`);
+    });
+
+    /* ---------- Toast e atalhos do header ---------- */
+    const toast = $('#toast');
+    const toastText = $('#toastText');
+    let toastTimer = null;
+
+    function showToast(message) {
+      if (!toast || !toastText) return;
+      toastText.textContent = message;
+      toast.classList.add('is-visible');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 3200);
+    }
+
+    $('#notifBtn').addEventListener('click', () => {
+      showToast('3 notificações · todos os agentes operando normalmente.');
+    });
+    $('#avatarBtn').addEventListener('click', () => {
+      showToast(`Conta de demonstração · Grupo Horizonte · ${$('#planBadge').textContent}.`);
+    });
+    $('#helpLink').addEventListener('click', event => {
+      event.preventDefault();
+      showView('panel');
+      setTimeout(() => {
+        $('.chat-card').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        chatInput.focus();
+      }, 160);
+    });
+
+    /* ---------- Inicialização ---------- */
+    renderRange('today', { animate: false });
+    renderActivities('Todos');
+    showView(location.hash === '#dashboard' ? 'dashboard' : 'panel', { scroll: false, keepHash: true });
+
+    window.addEventListener('hashchange', () => {
+      showView(location.hash === '#dashboard' ? 'dashboard' : 'panel', { scroll: false, keepHash: true });
+    });
+  })();
+  </script>
+</body>
+</html>
+
+
+
